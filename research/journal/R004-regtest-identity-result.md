@@ -1,0 +1,4 @@
+# Native identity integration result
+2026-12-11 Pacific. Verified actual GitHub Actions job logs: release checksum OK; all seven RPC checks true against v5.1.3, wallet-disabled regtest, separate network namespace. Run https://github.com/Keyare/SYS-GROW/actions/runs/48930362631, commit b6f0b53075915932aa6b4d3fa79da5c2d4f60345. Separate record validation failed with Invalid status in https://github.com/Keyare/SYS-GROW/actions/runs/48930362553. Corrected experiment status to completed; validator unchanged. This validates proof of key control, not real registered operator membership or actual signing. No economic or security superiority established.
+
+Next bounded experiment: synthetic regtest coinbase commitment and active-chain inclusion proof before invalidation and after reconsideration. No real funds or wallets. Pending execution.

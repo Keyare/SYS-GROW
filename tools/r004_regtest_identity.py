@@ -43,7 +43,7 @@ def fixture_checks(call):
     }
 
 
-def main(bindir):
+def main(bindir, checks=fixture_checks):
     bindir = Path(bindir).resolve()
     with tempfile.TemporaryDirectory(prefix='sysgrow-regtest-') as tmp:
         with socket.socket() as sock:
@@ -54,7 +54,9 @@ def main(bindir):
         def call(method, *params):
             cmd = [str(bindir/'syscoin-cli'), *common, '-rpcconnect=127.0.0.1', method, *params]
             p = subprocess.run(cmd, capture_output=True, text=True, timeout=10, check=True)
-            return json.loads(p.stdout)
+            if method == 'gettxoutproof':
+                return p.stdout.strip()
+            return json.loads(p.stdout) if p.stdout.strip() else None
         log = Path(tmp)/'startup.log'
         with log.open('w') as out:
             daemon = subprocess.Popen(args, stdout=out, stderr=subprocess.STDOUT)
@@ -72,7 +74,7 @@ def main(bindir):
                         time.sleep(1)
                 if info['chain'] != 'regtest' or call('getnetworkinfo')['networkactive'] is not False:
                     raise RuntimeError('isolation assertion failed')
-                results = fixture_checks(call)
+                results = checks(call)
                 print(json.dumps(results, indent=2))
                 if not all(results.values()):
                     raise AssertionError('native RPC fixture mismatch')

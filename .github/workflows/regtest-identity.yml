@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'tools/r004_regtest_identity.py'
+      - 'tools/r004_regtest_commitment.py'
       - '.github/workflows/regtest-identity.yml'
 permissions:
   contents: read
@@ -30,4 +31,4 @@ jobs:
           BIN_DIR="$(dirname "$(find "$RUNNER_TEMP/sysgrow-release" -type f -name syscoind -print -quit)")"
           test -x "$BIN_DIR/syscoind"
           test -x "$BIN_DIR/syscoin-cli"
-          sudo unshare --net bash -c 'ip link set lo up; exec runuser -u "$1" -- python3 "$2" --bin-dir "$3"' bash "$(id -un)" "$GITHUB_WORKSPACE/tools/r004_regtest_identity.py" "$BIN_DIR"
+          sudo unshare --net bash -c 'ip link set lo up; exec runuser -u "$1" -- python3 "$2" --bin-dir "$3"' bash "$(id -un)" "$GITHUB_WORKSPACE/tools/r004_regtest_commitment.py" "$BIN_DIR"
