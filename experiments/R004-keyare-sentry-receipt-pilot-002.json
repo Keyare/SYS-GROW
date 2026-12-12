@@ -1,0 +1,19 @@
+{
+  "id": "R004-keyare-sentry-receipt-pilot-002",
+  "status": "completed",
+  "hypothesis": "Application-only signatures can bind research receipts to a task and membership snapshot; a Sentry registry cannot on its own prove owner independence or scientific truth.",
+  "baseline": "Conventional signed membership roster and receipt verification; same cryptographic rules applicable to either registry.",
+  "method": "Execute standalone Node v22.16.0 using ephemeral Ed25519 keys and synthetic four-member roster; verify 3-of-4 same-digest certificates, rejection fixtures and owner-label deduplication. Compare established CometBFT consensus requirements.",
+  "metric": "14 fixed assertions, 64-byte signature, no real identity or chain interaction.",
+  "stopping_rule": "Stop at local cryptographic fixture; do not deploy or treat certificates as consensus.",
+  "sources": [
+    "https://www.rfc-editor.org/info/rfc8032/",
+    "https://www.rfc-editor.org/rfc/rfc8785.html",
+    "https://github.com/cometbft/cometbft/blob/main/spec/consensus/consensus.md",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/rpcevo.cpp#L78-L150"
+  ],
+  "results": "All 14 assertions passed in local Node. Tested valid quorums, insufficient and duplicate signer rejection, altered digest, forged signature, wrong project/task, stale epoch/snapshot, expiry, revocation, known common owner and conflicting digest. No distinctive Syscoin advantage shown.",
+  "limitations": "Trusted local roster, clock, owner labels and fictional snapshot. No actual registration proof, ownership discovery, replay persistence, equivocation prevention, transport, membership reconfiguration, consensus or scientific reproduction. Fixed ordered primitive array encoding is not RFC8785 canonical JSON. No resource/price measurement. Two differently signed valid certificates can still exist under dishonest threshold; no production use.",
+  "reproduction": "node tools/r004_sentry_receipt_pilot.cjs; executed local source SHA256 85cf629b667572c661e93e26dabe14f7dbce14ab11d219262f9cb31a1e78f7c0; compare deterministic assertions rather than generated keys.",
+  "review": "Independent review pending."
+}
