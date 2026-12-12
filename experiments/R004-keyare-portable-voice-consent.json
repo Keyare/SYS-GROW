@@ -1,0 +1,23 @@
+{
+  "id": "R004-keyare-portable-voice-consent",
+  "status": "completed",
+  "hypothesis": "Portable artist authorization may help independent audio providers, but shared-ledger advantage requires evidence of issuer availability or equivocation problems that signed credential status cannot handle economically.",
+  "baseline": "W3C signed bitstring status lists; centralized voice licensing and existing IP platform Story.",
+  "method": "Review public sources; simulate a synthetic authorization cache with revocation at second 1, one request per second, four cache TTL values and optional 120s issuer outage, fail closed on stale cache. Five checks executed in JS.",
+  "metric": "Count post-revocation accepts, stale denials and revoked denials over 600 requests; no real identity or rights data.",
+  "stopping_rule": "Stop after eight scenarios; do not recommend until equal freshness, privacy, trust and lifecycle cost compared.",
+  "sources": [
+    "https://www.w3.org/TR/2025/REC-vc-bitstring-status-list-20250515/",
+    "https://councilmusicmakers.org/aiguidance-sep2026/",
+    "https://musiciansunion.org.uk/legal-money/ai-guidance-for-musicians/protecting-yourself-and-your-creative-work",
+    "https://elevenlabs.io/iconic-marketplace",
+    "https://www.voice-swap.ai/business-terms",
+    "https://portal.story.foundation/",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/params/config.go#L75-L100",
+    "https://github.com/syscoin/syscoin/pull/609"
+  ],
+  "results": "Five checks passed, eight scenarios. At TTL 5 seconds four hypothetical stale accepts; at TTL 300 seconds 299. With 60-second TTL and issuer outage until second 120, 59 stale accepts and 60 stale-cache denials. No Syscoin implementation tested; a ledger would also need bounded freshness, independent queries and signer authorization.",
+  "limitations": "Assumes deterministic periodic access, immediate publication on refresh, perfectly authenticated snapshots, one credential, fail-closed after TTL and immediate recovery. Does not measure actual W3C implementation, network, legal rights, license validity, finality, latency or price. Denial counts are for requests already revoked, not legitimate users; separate legitimate-user availability scenario needed. No actual music provider, funds or personal data.",
+  "reproduction": "node tools/r004_voice_consent_cache.cjs; compare JSON and source links; extend with authorized requests, replicated issuer and independent chain node implementations.",
+  "review": "Independent review pending."
+}

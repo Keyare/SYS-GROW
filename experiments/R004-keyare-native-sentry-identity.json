@@ -1,0 +1,22 @@
+{
+  "id": "R004-keyare-native-sentry-identity",
+  "status": "completed",
+  "hypothesis": "Native Syscoin owner proof can serve as the trust root of a scoped research coordinator delegation without requiring arbitrary self-issued identity.",
+  "baseline": "Conventional signed operator roster and earlier ephemeral application key prototype.",
+  "method": "Inspect pinned Core registration, owner address serialization and message verification; execute 15 fixture policy checks; analyze incremental fee versus off-chain authentication.",
+  "metric": "15 policy assertions; identify supported address types and next regtest requirements.",
+  "stopping_rule": "Stop after source inspection and synthetic policy checks; no actual wallet signatures or deployment.",
+  "sources": [
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/evo/dmnstate.cpp#L36-L57",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/util/message.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/wallet/rpc/signmessage.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/wallet/wallet.cpp#L2218-L2229",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/evo/providertx.cpp#L176-L241",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/evo/deterministicmns.cpp#L567-L589",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/rpcevo.cpp#L101-L150"
+  ],
+  "results": "15/15 checks passed. Native verifier supports PKHash and WitnessV0KeyHash; registered ownerAddress is WitnessV0KeyHash. Native verification and current membership may anchor delegated app key; no demonstrated cost superiority. No required on-chain fee from off-chain messages.",
+  "limitations": "Fixture signatureVerified and chain state are booleans; no real signature verification, regtest, nonce consumption, consensus, proof of unique human ownership, cost or demand measurement. Design not production-ready.",
+  "reproduction": "node tools/r004_native_identity_policy.cjs; inspect pinned source; execute isolated regtest owner address sign/verify next.",
+  "review": "Independent review pending."
+}

@@ -1,0 +1,29 @@
+{
+  "id": "R004-keyare-permanent-research-checkpoint",
+  "status": "completed",
+  "hypothesis": "Combine Syscoin collateral-backed operator authorization, canonical transaction inclusion, merged-mined security and ChainLocks to maintain portable research event commitments independent of one repository operator.",
+  "baseline": "GitHub signed Git history plus OpenTimestamps/Bitcoin anchoring; conventional transparency log and Rootstock or other blockchain checkpoints.",
+  "method": "Collect recent source-labelled hashrate estimates and inspect actual Core target, AuxPoW, proof RPCs, relay payload limit and DA retention; calculate ideal event batch commitment and Merkle sibling bytes.",
+  "metric": "Estimate rough relative hashrate range with uncertainty; 3 arithmetic assertions; record proof/retention requirements and compare individual vs batched anchors.",
+  "stopping_rule": "Stop after evidence screen and arithmetic; no funded transactions, operator enrollment, live daemon or deployed contract.",
+  "sources": [
+    "https://miningpoolstats.stream/syscoin",
+    "https://minerstat.com/coin/sys",
+    "https://www.coinwarz.com/syscoin-hashrate",
+    "https://www.coinwarz.com/bitcoin-hashrate",
+    "https://pro.startmining.io/en/network",
+    "https://status-api.syscoin.org/mining",
+    "https://docs.syscoin.org/docs/guides/mining_setup",
+    "https://docs.syscoin.org/docs/architecture/data-availability",
+    "https://www.rootstocklabs.com/blog/rootstocklabs-institutional-bitcoin-finance-q3-2026/",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/kernel/chainparams.cpp#L175",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/txoutproof.cpp#L22-L175",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/auxpow.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/policy/policy.h#L76",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/primitives/transaction.h#L69-L74"
+  ],
+  "results": "Recent search snapshots show SYS 366.2–396 EH/s (MiningPoolStats 370.04 EH/s), BTC 963–1007 EH/s, rough asynchronous ratio 36.4–41.1%; CoinWarz opened page returned older Dec 6 snapshot 356 EH/s and incorrectly describes 60s target, current Core source 150s. Official status API unavailable through web retrieval, no pool shares verified. Rootstock reported Q2 2026 83.96%, not synchronized comparison. gettxoutproof reads block and constructs Merkle proof; verifytxoutproof checks Merkle root and active chain membership. 1000 events hypothetical one 32-byte root vs 1000 individual 32-byte commitments, 320 sibling bytes for balanced binary tree padded to power of two. Three arithmetic checks passed. No measured superiority.",
+  "limitations": "Hashrate estimates not direct participating BTC share, asynchronous windows, possible inconsistent methodology. Do not infer absolute security or claim Syscoin more secure than BTC. No guarantee all nodes retain all history; PoDA bytes prunable; archive original events and proof. Proof RPC trusts queried node unless independently verified; ChainLock must be verified separately. No actual anchoring, fee comparison, runtime or real events. Merkle sibling calculation excludes index, size, serialization, transaction proof, finality proof, archive and overhead.",
+  "reproduction": "node tools/r004_research_checkpoint_model.cjs; compare JSON and pinned Core source; next actual regtest test, then compare conventional transparency log plus Bitcoin anchoring against matched service.",
+  "review": "Independent review pending."
+}

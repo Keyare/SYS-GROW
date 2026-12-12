@@ -1,0 +1,107 @@
+{
+  "cases": [
+    {
+      "name": "known genuine endpoint",
+      "denylist": "not_listed",
+      "directory": "listed",
+      "witnessed": "listed",
+      "hypotheticalAnchor": "listed",
+      "expected": "listed"
+    },
+    {
+      "name": "new lookalike",
+      "denylist": "not_listed",
+      "directory": "unverified",
+      "witnessed": "unverified",
+      "hypotheticalAnchor": "unverified",
+      "expected": "unverified"
+    },
+    {
+      "name": "known phishing endpoint",
+      "denylist": "blocked",
+      "directory": "unverified",
+      "witnessed": "unverified",
+      "hypotheticalAnchor": "unverified",
+      "expected": "unverified"
+    },
+    {
+      "name": "spoofed caller ID",
+      "denylist": "not_listed",
+      "directory": "callback_only",
+      "witnessed": "callback_only",
+      "hypotheticalAnchor": "callback_only",
+      "expected": "callback_only"
+    },
+    {
+      "name": "expired directory",
+      "denylist": "not_listed",
+      "directory": "unavailable",
+      "witnessed": "unavailable",
+      "hypotheticalAnchor": "unavailable",
+      "expected": "unavailable"
+    },
+    {
+      "name": "invalid signature",
+      "denylist": "not_listed",
+      "directory": "unavailable",
+      "witnessed": "unavailable",
+      "hypotheticalAnchor": "unavailable",
+      "expected": "unavailable"
+    },
+    {
+      "name": "unregistered organization",
+      "denylist": "not_listed",
+      "directory": "unverified",
+      "witnessed": "unverified",
+      "hypotheticalAnchor": "unverified",
+      "expected": "unverified"
+    },
+    {
+      "name": "revoked old domain",
+      "denylist": "not_listed",
+      "directory": "unverified",
+      "witnessed": "unverified",
+      "hypotheticalAnchor": "unverified",
+      "expected": "unverified"
+    },
+    {
+      "name": "conflicting signed view",
+      "denylist": "not_listed",
+      "directory": "listed",
+      "witnessed": "unavailable",
+      "hypotheticalAnchor": "unavailable",
+      "expected": "unavailable"
+    },
+    {
+      "name": "authorized site compromised",
+      "denylist": "not_listed",
+      "directory": "listed",
+      "witnessed": "listed",
+      "hypotheticalAnchor": "listed",
+      "expected": "listed"
+    },
+    {
+      "name": "genuine clinic",
+      "denylist": "not_listed",
+      "directory": "listed",
+      "witnessed": "listed",
+      "hypotheticalAnchor": "listed",
+      "expected": "listed"
+    },
+    {
+      "name": "freshness source unreachable",
+      "denylist": "not_listed",
+      "directory": "listed",
+      "witnessed": "unavailable",
+      "hypotheticalAnchor": "unavailable",
+      "expected": "unavailable"
+    }
+  ],
+  "metrics": {
+    "fixtures": 12,
+    "witnessedExpectedMatches": 12,
+    "anchorDifferences": 0,
+    "directoryDifferences": 2
+  },
+  "limitations": "Boolean signature, expiry and consistency oracle; no actual crypto, network, fraud-detection rates or latency; listed is identity binding only, not safety."
+}

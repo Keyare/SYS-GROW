@@ -1,0 +1,55 @@
+{
+  "rows": [
+    {
+      "name": "normal",
+      "centralOnline": true,
+      "offlineSigned": true,
+      "chainPortable": true,
+      "transferPermitted": true
+    },
+    {
+      "name": "vendor offline; offline installer",
+      "centralOnline": false,
+      "offlineSigned": true,
+      "chainPortable": true,
+      "transferPermitted": true
+    },
+    {
+      "name": "vendor offline; missing installer",
+      "centralOnline": false,
+      "offlineSigned": false,
+      "chainPortable": false,
+      "transferPermitted": true
+    },
+    {
+      "name": "vendor offline; server-only executable",
+      "centralOnline": false,
+      "offlineSigned": false,
+      "chainPortable": false,
+      "transferPermitted": true
+    },
+    {
+      "name": "receipt lost",
+      "centralOnline": false,
+      "offlineSigned": false,
+      "chainPortable": false,
+      "transferPermitted": true
+    },
+    {
+      "name": "license prohibits transfer",
+      "centralOnline": false,
+      "offlineSigned": true,
+      "chainPortable": true,
+      "transferPermitted": false
+    },
+    {
+      "name": "store database missing purchase",
+      "centralOnline": false,
+      "offlineSigned": true,
+      "chainPortable": true,
+      "transferPermitted": true
+    }
+  ],
+  "assertions": 7,
+  "limitations": "Assumes equivalent surviving proof and compatible executable; no chain, digital signature, DRM, network, legal or user test. Nontransferable licenses can remain usable by original owner; transfer is separate."
+}

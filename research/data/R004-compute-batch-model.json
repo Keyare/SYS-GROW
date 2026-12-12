@@ -1,0 +1,75 @@
+{
+  "assumptions": {
+    "payloadGB": 10,
+    "rates": [
+      10,
+      20,
+      100,
+      1000
+    ],
+    "jobs": 12,
+    "minutesPerJob": 10,
+    "workers": 4,
+    "electricityUSDPerKWh": 0.12
+  },
+  "transfer": [
+    {
+      "mbps": 10,
+      "minutes": 133.33333333333334
+    },
+    {
+      "mbps": 20,
+      "minutes": 66.66666666666667
+    },
+    {
+      "mbps": 100,
+      "minutes": 13.333333333333334
+    },
+    {
+      "mbps": 1000,
+      "minutes": 1.3333333333333333
+    }
+  ],
+  "batch": [
+    {
+      "mbps": 10,
+      "uncachedParallelMinutes": 163.33333333333334,
+      "cachedParallelMinutes": 30,
+      "localMinutes": 120
+    },
+    {
+      "mbps": 20,
+      "uncachedParallelMinutes": 96.66666666666667,
+      "cachedParallelMinutes": 30,
+      "localMinutes": 120
+    },
+    {
+      "mbps": 100,
+      "uncachedParallelMinutes": 43.333333333333336,
+      "cachedParallelMinutes": 30,
+      "localMinutes": 120
+    },
+    {
+      "mbps": 1000,
+      "uncachedParallelMinutes": 31.333333333333332,
+      "cachedParallelMinutes": 30,
+      "localMinutes": 120
+    }
+  ],
+  "energy": [
+    {
+      "watts": 100,
+      "usdPerHour": 0.012
+    },
+    {
+      "watts": 250,
+      "usdPerHour": 0.03
+    },
+    {
+      "watts": 400,
+      "usdPerHour": 0.048
+    }
+  ],
+  "assertions": 5,
+  "limitations": "Hypothetical equal workers, one parallel transfer per worker at assumed effective link speed, no shared uplink contention or download/verification/retry overhead. No measured runtime, real electricity tariff, or like-for-like cloud cost comparison."
+}

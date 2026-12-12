@@ -1,0 +1,18 @@
+{
+  "id": "R004-keyare-poda-offline-verifier",
+  "status": "completed",
+  "hypothesis": "A dependency-free client can independently validate BLAKE2s payload integrity against a trusted expected digest using the existing Core retrieval result format, without claiming finality.",
+  "baseline": "R004 opportunity screen only; no offline integrity diagnostic.",
+  "method": "Read pinned Core RPC implementations and test source, implement verifier, run nine synthetic Python unit tests.",
+  "metric": "Nine checks pass including 2 MiB synthetic payload and rejection of corrupt payload; chainlock remains explicitly node-reported.",
+  "stopping_rule": "Stop after offline fixture tests; no live node, transactions, wallets or spending.",
+  "sources": [
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/services/rpc/nevmrpc.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/services/rpc/wallet/nevmwalletrpc.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/test/functional/feature_nevm_data.py"
+  ],
+  "results": "9/9 tests passed locally in 0.504s. Known BLAKE2s abc vector verified; tamper, missing data, length, lookup mismatch, versioned input and maximum size checks passed; chainlock provenance preserved.",
+  "limitations": "Only BLAKE2s, not legacy Keccak; offline fixtures not live Core responses. Expected digest must originate from a trusted source. Integrity does not prove publication, availability over time, finality or economic advantage. Source inspection suggests stats=true may encounter missing mtp in unconditional sorting; not runtime reproduced or reported upstream.",
+  "reproduction": "python -m unittest discover -s tests -v; python tools/poda_verify.py fixture.json EXPECTED_64_HEX_DIGEST (fixture must be RPC result object, not full JSON-RPC envelope).",
+  "review": "Independent review pending."
+}

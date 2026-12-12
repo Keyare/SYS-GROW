@@ -1,0 +1,146 @@
+{
+  "seed": 20261211,
+  "algorithm": "uint32 LCG state=(1664525*state+1013904223) mod 2^32; u=state/2^32; Fisher-Yates descending, choose first 12; draw mechanism then constraint using floor(u*length)",
+  "sectors": [
+    "11",
+    "21",
+    "22",
+    "23",
+    "31-33",
+    "41",
+    "44-45",
+    "48-49",
+    "51",
+    "52",
+    "53",
+    "54",
+    "55",
+    "56",
+    "61",
+    "62",
+    "71",
+    "72",
+    "81",
+    "91"
+  ],
+  "mechanisms": [
+    "offline-first",
+    "shared simulation",
+    "robotics",
+    "portable entitlement",
+    "competitive scheduling",
+    "selective disclosure",
+    "equipment pooling",
+    "public verifiability",
+    "modular hardware",
+    "cross-organization recovery"
+  ],
+  "constraints": [
+    "low bandwidth",
+    "no trusted central operator",
+    "disconnected sites",
+    "short-lived data",
+    "long equipment lifetime",
+    "small budget",
+    "multiple independent owners",
+    "accessibility"
+  ],
+  "concepts": [
+    {
+      "sector": "54",
+      "prompt": "Offline-first / small budget",
+      "concept": "Pocket laboratory exchange: community labs share instrument workflows and portable experiment checkpoints across independent operators.",
+      "baseline": "Git bundles, signed manifests and local object storage",
+      "fit": "PoDA for brief multi-party synchronization only if independent availability is essential",
+      "decision": "exploratory"
+    },
+    {
+      "sector": "72",
+      "prompt": "Portable entitlement / short-lived data",
+      "concept": "Disruption pass: a hotel guest can transfer an accommodation or meal entitlement among unrelated providers during a travel disruption.",
+      "baseline": "Federated booking APIs and signed vouchers",
+      "fit": "NEVM shared redemption state if providers cannot agree on a clearing operator; offline double redemption remains unsolved",
+      "decision": "wildcard"
+    },
+    {
+      "sector": "61",
+      "prompt": "Modular hardware / low bandwidth",
+      "concept": "Reusable physical classroom experiment kits with offline lessons and cross-school component lending.",
+      "baseline": "Local content and library inventory software",
+      "fit": "No demonstrated distinct capability",
+      "decision": "reject integration"
+    },
+    {
+      "sector": "81",
+      "prompt": "Cross-organization recovery / small budget",
+      "concept": "Orphaned-machine rescue: independent repair shops recover interoperable maintenance histories after a manufacturer or software vendor closes.",
+      "baseline": "Signed portable records, replicated archives and standard product passports",
+      "fit": "Durable commitment or shared status registry only if recovery and operator independence justify extra complexity; PoDA alone cannot preserve decades of records",
+      "decision": "exploratory"
+    },
+    {
+      "sector": "52",
+      "prompt": "Equipment pooling / long equipment lifetime",
+      "concept": "Shared equipment risk pool with portable inspection evidence and simple ordinary-currency claims workflow.",
+      "baseline": "Conventional insurer and signed inspection reports",
+      "fit": "No verified need for public shared settlement; regulated activity",
+      "decision": "defer"
+    },
+    {
+      "sector": "11",
+      "prompt": "Modular hardware / no trusted central operator",
+      "concept": "Cooperative irrigation modules coordinate access to shared machinery across independent farms.",
+      "baseline": "Local controllers, signed allocation logs and cooperative governance",
+      "fit": "NEVM allocation state could coordinate independent owners, but safety and physical enforcement remain off-chain",
+      "decision": "exploratory"
+    },
+    {
+      "sector": "23",
+      "prompt": "Modular hardware / long equipment lifetime",
+      "concept": "Reusable construction components carry repair, inspection and reuse records through multiple building projects.",
+      "baseline": "BIM-compatible product passports and signed records",
+      "fit": "Conditional shared registry; no advantage over standards demonstrated",
+      "decision": "exploratory"
+    },
+    {
+      "sector": "22",
+      "prompt": "Modular hardware / low bandwidth",
+      "concept": "Household power flexibility kit coordinates batteries and appliances during constrained grid periods.",
+      "baseline": "OpenADR and local controllers",
+      "fit": "No verified benefit to chain-based real-time control; optional auditable settlement needs independent study",
+      "decision": "reject control integration"
+    },
+    {
+      "sector": "41",
+      "prompt": "Public verifiability / accessibility",
+      "concept": "Accessible surplus inventory exchange across unrelated distributors with clear stock reservation rules.",
+      "baseline": "Existing B2B marketplace and inventory APIs",
+      "fit": "Shared reservation state if parties reject central broker; real inventory still relies on trusted input",
+      "decision": "exploratory"
+    },
+    {
+      "sector": "62",
+      "prompt": "Robotics / low bandwidth",
+      "concept": "Offline equipment maintenance assistant for shared assistive robots, with no patient records.",
+      "baseline": "Local equipment logs and approved maintenance workflow",
+      "fit": "No verified need; public data and safety constraints",
+      "decision": "reject integration"
+    },
+    {
+      "sector": "44-45",
+      "prompt": "Public verifiability / long equipment lifetime",
+      "concept": "Repairability passport scanner for consumers comparing secondhand durable goods.",
+      "baseline": "EU DPP, QR identifiers, signed statements",
+      "fit": "Potential independent historical commitment; no evidence of cheaper or easier operation",
+      "decision": "exploratory"
+    },
+    {
+      "sector": "55",
+      "prompt": "Cross-organization recovery / disconnected sites",
+      "concept": "Business continuity capsule: encrypted portable workflow state for independent partners when a shared SaaS vendor fails.",
+      "baseline": "Encrypted backups, export standards and replicated storage",
+      "fit": "PoDA might assist short synchronization across distrustful operators, but finite retention prevents disaster archive replacement",
+      "decision": "exploratory"
+    }
+  ]
+}

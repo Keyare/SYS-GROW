@@ -1,0 +1,21 @@
+{
+  "id": "R004-keyare-industry-rotation-002",
+  "status": "completed",
+  "hypothesis": "Under-covered sectors may reveal requirements for neutral shared state; existing commercial interoperability infrastructure may eliminate apparent blockchain advantage.",
+  "baseline": "Eight major sectors seed_only, previous industry rotation and music research.",
+  "method": "Seeded 12 prompts with eight under-covered sectors first; screen duplicates and conventional alternatives; inspect UNCITRAL and DCSA/ICC primary sources; verify upstream Core release and NEVM pinned head; compare abstract mesh and hub topology.",
+  "metric": "All major sectors receive additional concept screening; explicit competitive counterfactuals; verify two arithmetic assertions; preserve rejection and duplicate outcomes.",
+  "stopping_rule": "Stop at source and concept screen; no product recommendation without matched-service comparative evidence.",
+  "sources": [
+    "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_transferable_records",
+    "https://dcsa.org/newsroom/five-ebl-platforms-adopt-dcsa-interoperability-annex",
+    "https://dcsa.org/newsroom/ebl-interoperability-milestone",
+    "https://iccwbo.org/news-publications/news/electronic-bill-of-lading-adoption-grows-as-focus-shifts-to-interoperability/",
+    "https://academy.iccwbo.org/digital-trade/article/federated-trade-ecosystems-part-1/",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/params/config.go#L75-L100"
+  ],
+  "results": "12 prompts, 10 new concepts and 2 duplicates deferred. Five integrations rejected, three exploratory, one wildcard and one targeted freight screen. All 20 sectors receive additional screening including music duplicate review. UNCITRAL exclusive control is technology-neutral; DCSA announced five interoperable providers on June 4 2026. ICC November report identifies remaining cross-platform assurance gaps. Shared hub and chain both reduce connection count relative to full mesh; no distinctive Syscoin advantage.",
+  "limitations": "No live network, provider interviews, engineering cost or legal compliance assessment. Topology arithmetic counts hypothetical links, not actual DCSA network architecture, costs, performance, or trust. Source screen only for freight; no complete sector research. No prototype, financial activity, or production deployment.",
+  "reproduction": "Inspect linked sources and research/data/R004-industry-rotation-002.json; compute mesh n(n-1)/2 and hub n; rerun seeded prompt generator using recorded axes and ordered sector list.",
+  "review": "Independent review pending."
+}

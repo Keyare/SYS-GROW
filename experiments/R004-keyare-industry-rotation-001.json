@@ -1,0 +1,21 @@
+{
+  "id": "R004-keyare-industry-rotation-001",
+  "status": "completed",
+  "hypothesis": "Seeded cross-industry ideation produces non-financial concepts with explicit counterfactuals, while regulatory and standards evidence can reject weak blockchain fits.",
+  "baseline": "All 20 sector ledger entries were seed_only, concept count 1. Previous research concentrated on PoDA and Bitcoin checkpoints.",
+  "method": "Seed 20261211, 32-bit LCG (1664525*x+1013904223 mod 2^32), Fisher-Yates sector shuffle, draw mechanism and constraint from recorded arrays. Generate 12 concepts, screen each against conventional alternative, inspect primary EU product passport and OpenADR sources and pinned Syscoin capability evidence. No user tests.",
+  "metric": "12 distinct sector concepts, each with conventional alternative and explicit fit gate; track concept counts separately from evidence review; no unverified recommendation.",
+  "stopping_rule": "Stop after 12 concepts and targeted evidence review; no deployment or outreach.",
+  "sources": [
+    "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport_en",
+    "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/explore-our-faqs_en",
+    "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R3110",
+    "https://www.openadr.org/about-openadr",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/primitives/transaction.h#L69-L74",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/params/config.go#L75-L100"
+  ],
+  "results": "12 concepts across 12 sectors, 11 outside finance. Three integrations rejected at screening, one deferred, one wildcard, seven exploratory. EU DPP is genuine policy-driven need but supports centralized/decentralized architecture; PoDA finite retention cannot replace a durable product history. OpenADR covers interoperable demand-response signals; no blockchain advantage for appliance control established. No product passes competitive gate.",
+  "limitations": "Convenience concept screen not market validation. No user demand, comparable costs, prototypes or live network tests. EU sector-specific requirements and timelines require further review. Random input reproduction does not reproduce model ideation. No evidence of product superiority.",
+  "reproduction": "Review research/data/R004-industry-rotation-001.json and research/journal/R004-industry-rotation-001.md; reconstruct seeded draws from recorded arrays and algorithm. Compare cited sources and prototype only after meaningful requirement identified.",
+  "review": "Independent review pending."
+}

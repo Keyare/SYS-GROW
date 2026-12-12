@@ -1,0 +1,27 @@
+{
+  "events": 1000,
+  "verified_after_original_deleted": 1000,
+  "checks": {
+    "all records recovered": true,
+    "changed evidence rejected": true,
+    "changed position rejected": true,
+    "wrong count rejected": true,
+    "wrong root rejected": true,
+    "changed sibling rejected": true,
+    "short path rejected": true,
+    "extra path rejected": true,
+    "negative index rejected": true,
+    "padding index rejected": true,
+    "singleton verified": true,
+    "duplicate count bound": true,
+    "odd-size proof verified": true,
+    "missing archive record detected": true
+  },
+  "passed": 14,
+  "root": "f705e0aa52d96ab6f9ec1f7e594490261cad25d6099b180768b102dce3de4f00",
+  "sibling_bytes": 320,
+  "archive_json_bytes": 813781,
+  "build_seconds": 0.004581000999905882,
+  "verify_all_seconds": 0.01256485499993687,
+  "limitations": "Synthetic data, temporary on-disk mirror, independently trusted root assumed. No chain anchoring, signatures, actual repository deletion, finality or remote archive tested. Missing data not restored."
+}

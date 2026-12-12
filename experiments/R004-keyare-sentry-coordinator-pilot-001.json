@@ -1,0 +1,17 @@
+{
+  "id": "R004-keyare-sentry-coordinator-pilot-001",
+  "status": "completed",
+  "hypothesis": "Redundant coordinators can improve availability under a central outage, but native Sentry registration alone cannot improve serialized scheduling semantics over ordinary federation.",
+  "baseline": "Single coordinator plus ideal federated replicated queue.",
+  "method": "Execute deterministic 24-task, six-worker single-process scheduling model; central coordinator unavailable ticks 8–15, one expired claim at tick 3; compare identical ideal federation and Sentry overlay. Enumerate quorum subsets for intersection safety.",
+  "metric": "Completion at tick24 and eventual completion, duplicate accepted claims, stale claim recovery, review assignments, quorum overlap; ten deterministic checks.",
+  "stopping_rule": "Stop after abstract model and quorum arithmetic, no real enrollment, keys, network or service deployment.",
+  "sources": [
+    "https://github.com/Keyare/SYS-GROW/blob/45ba952125533becc10bee4c65286a45dabcdf2c/research/prospectus/sentry-research-coordination.md",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/rpcevo.cpp#L78-L150"
+  ],
+  "results": "10/10 checks passed in JavaScript execution. Central 15/24 before recovery versus 23/24 for both ideal replicated roles. All eventually complete 24/24. One expired claim recovered per role; zero conflicting claims under imposed serialization. Quorum 2-of-3 intersects in one member, so one equivocator can be sole intersection; 3-of-4 intersects in two, enough to include honest participant under f=1 assumption. No distinctive Syscoin advantage demonstrated.",
+  "limitations": "No actual replicated queue, consensus, cryptographic receipt, operator enrollment, owner-independence, CPU/RAM, bandwidth or network test. Review assignment is not completed review. Quorum overlap alone does not establish consensus, liveness or security. Model assumes perfect serialization and ideal availability for both replicated roles. Partial pilot; revoked operator, forged receipt, common-owner control and conflicting evidence tests remain outstanding. Standalone script not separately run; function executed in tool.",
+  "reproduction": "node tools/r004_sentry_coordinator_pilot.cjs; compare JSON to research/data/R004-sentry-coordinator-pilot-001.json.",
+  "review": "Independent review pending."
+}

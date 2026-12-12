@@ -1,0 +1,64 @@
+{
+  "checks": [
+    {
+      "name": "valid 3-of-4",
+      "pass": true
+    },
+    {
+      "name": "alternate valid quorum",
+      "pass": true
+    },
+    {
+      "name": "insufficient quorum",
+      "pass": true
+    },
+    {
+      "name": "duplicate signer",
+      "pass": true
+    },
+    {
+      "name": "tampered result",
+      "pass": true
+    },
+    {
+      "name": "forged signature",
+      "pass": true
+    },
+    {
+      "name": "wrong project",
+      "pass": true
+    },
+    {
+      "name": "wrong task",
+      "pass": true
+    },
+    {
+      "name": "stale epoch",
+      "pass": true
+    },
+    {
+      "name": "wrong snapshot",
+      "pass": true
+    },
+    {
+      "name": "expired",
+      "pass": true
+    },
+    {
+      "name": "revoked signer",
+      "pass": true
+    },
+    {
+      "name": "shared owner",
+      "pass": true
+    },
+    {
+      "name": "conflicting evidence",
+      "pass": true
+    }
+  ],
+  "total": 14,
+  "passed": 14,
+  "signature_bytes": 64,
+  "limitations": "Local ephemeral keys; trusted synthetic roster, owner labels and clock; not consensus, proof of ownership, or scientific validation."
+}

@@ -1,0 +1,67 @@
+{
+  "units": "hypothetical cost units, not SYS or fiat",
+  "tests": [
+    {
+      "name": "one per record",
+      "passed": true
+    },
+    {
+      "name": "full batch",
+      "passed": true
+    },
+    {
+      "name": "partial batch",
+      "passed": true
+    },
+    {
+      "name": "offchain overhead",
+      "passed": true
+    },
+    {
+      "name": "invalid size",
+      "passed": true
+    },
+    {
+      "name": "negative cost",
+      "passed": true
+    }
+  ],
+  "scenarios": [
+    {
+      "records": 1000,
+      "batchSize": 1,
+      "anchorCost": 1,
+      "perRecordCost": 0.01,
+      "anchors": 1000,
+      "totalCost": 1010,
+      "costPerRecord": 1.01
+    },
+    {
+      "records": 1000,
+      "batchSize": 10,
+      "anchorCost": 1,
+      "perRecordCost": 0.01,
+      "anchors": 100,
+      "totalCost": 110,
+      "costPerRecord": 0.11
+    },
+    {
+      "records": 1000,
+      "batchSize": 100,
+      "anchorCost": 1,
+      "perRecordCost": 0.01,
+      "anchors": 10,
+      "totalCost": 20,
+      "costPerRecord": 0.02
+    },
+    {
+      "records": 1000,
+      "batchSize": 1000,
+      "anchorCost": 1,
+      "perRecordCost": 0.01,
+      "anchors": 1,
+      "totalCost": 11,
+      "costPerRecord": 0.011
+    }
+  ]
+}

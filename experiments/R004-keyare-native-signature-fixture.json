@@ -1,0 +1,19 @@
+{
+  "id": "R004-keyare-native-signature-fixture",
+  "status": "completed",
+  "hypothesis": "Syscoin's native signed-message format can authenticate a synthetic research delegation against a registered owner's key hash without a transaction.",
+  "baseline": "Previous policy-only synthetic identity tests; conventional signatures.",
+  "method": "Reconstruct source message framing (CompactSize strings, Syscoin magic, double SHA256), recover secp256k1 compressed public key from 65-byte compact signature, compare HASH160. Generate fixture independently using Python cryptography/OpenSSL with publicly known scalar 1, verify DER signature using cryptography, determine compact recovery flag. Execute standard-library Python verifier locally.",
+  "metric": "11 fixed checks covering positive proof and malformed, wrong-domain, altered-scope/network/expiry and wrong-key cases.",
+  "stopping_rule": "Stop at offline fixture; no wallet, actual owner key, live RPC or registration.",
+  "sources": [
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/util/message.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/evo/dmnstate.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/signmessage.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/rpcevo.cpp"
+  ],
+  "results": "11/11 passed in local Python. Fixture signature independently generated and ECDSA verified by cryptography. Tested reconstructed format, not upstream daemon. No spending.",
+  "limitations": "Not production cryptography: hand-written reference arithmetic, not constant time or comprehensively audited; no address decoding, registration evidence, revocation, real delegation, daemon RPC or BLS/PQ test. Scalar 1 is public and must never be funded. No claim of distinctive economic advantage.",
+  "reproduction": "python tools/r004_native_signature_fixture.py; local executed file SHA256 21fff24572f1a2b58359a18f9b86ad36f1927749134a8059d99851a35ad5b87c. Python standard library with RIPEMD160 support. Fixture is fixed; no private key needed to verify.",
+  "review": "Independent review pending."
+}

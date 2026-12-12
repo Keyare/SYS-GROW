@@ -1,0 +1,202 @@
+{
+  "clients": [
+    {
+      "name": "always-online",
+      "interval": 15,
+      "outages": []
+    },
+    {
+      "name": "overnight",
+      "interval": 15,
+      "outages": [
+        [
+          0,
+          480
+        ]
+      ]
+    },
+    {
+      "name": "weekend",
+      "interval": 30,
+      "outages": [
+        [
+          0,
+          2880
+        ]
+      ]
+    },
+    {
+      "name": "weekly-reader",
+      "interval": 60,
+      "outages": [
+        [
+          0,
+          10080
+        ]
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "original",
+      "minute": 0
+    },
+    {
+      "id": "correction",
+      "minute": 30
+    },
+    {
+      "id": "retraction",
+      "minute": 120
+    }
+  ],
+  "results": [
+    {
+      "retention": 360,
+      "clients": [
+        {
+          "name": "always-online",
+          "received": 3,
+          "delay": {
+            "original": 0,
+            "correction": 0,
+            "retraction": 0
+          }
+        },
+        {
+          "name": "overnight",
+          "received": 1,
+          "delay": {
+            "retraction": 360
+          }
+        },
+        {
+          "name": "weekend",
+          "received": 0,
+          "delay": {}
+        },
+        {
+          "name": "weekly-reader",
+          "received": 0,
+          "delay": {}
+        }
+      ]
+    },
+    {
+      "retention": 1440,
+      "clients": [
+        {
+          "name": "always-online",
+          "received": 3,
+          "delay": {
+            "original": 0,
+            "correction": 0,
+            "retraction": 0
+          }
+        },
+        {
+          "name": "overnight",
+          "received": 3,
+          "delay": {
+            "original": 480,
+            "correction": 450,
+            "retraction": 360
+          }
+        },
+        {
+          "name": "weekend",
+          "received": 0,
+          "delay": {}
+        },
+        {
+          "name": "weekly-reader",
+          "received": 0,
+          "delay": {}
+        }
+      ]
+    },
+    {
+      "retention": 10080,
+      "clients": [
+        {
+          "name": "always-online",
+          "received": 3,
+          "delay": {
+            "original": 0,
+            "correction": 0,
+            "retraction": 0
+          }
+        },
+        {
+          "name": "overnight",
+          "received": 3,
+          "delay": {
+            "original": 480,
+            "correction": 450,
+            "retraction": 360
+          }
+        },
+        {
+          "name": "weekend",
+          "received": 3,
+          "delay": {
+            "original": 2880,
+            "correction": 2850,
+            "retraction": 2760
+          }
+        },
+        {
+          "name": "weekly-reader",
+          "received": 3,
+          "delay": {
+            "original": 10080,
+            "correction": 10050,
+            "retraction": 9960
+          }
+        }
+      ]
+    },
+    {
+      "retention": 43200,
+      "clients": [
+        {
+          "name": "always-online",
+          "received": 3,
+          "delay": {
+            "original": 0,
+            "correction": 0,
+            "retraction": 0
+          }
+        },
+        {
+          "name": "overnight",
+          "received": 3,
+          "delay": {
+            "original": 480,
+            "correction": 450,
+            "retraction": 360
+          }
+        },
+        {
+          "name": "weekend",
+          "received": 3,
+          "delay": {
+            "original": 2880,
+            "correction": 2850,
+            "retraction": 2760
+          }
+        },
+        {
+          "name": "weekly-reader",
+          "received": 3,
+          "delay": {
+            "original": 10080,
+            "correction": 10050,
+            "retraction": 9960
+          }
+        }
+      ]
+    }
+  ],
+  "assertions": 7
+}

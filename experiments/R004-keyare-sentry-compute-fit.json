@@ -1,0 +1,24 @@
+{
+  "id": "R004-keyare-sentry-compute-fit",
+  "status": "completed",
+  "hypothesis": "Registered Sentry operators may offer a reusable independent operator identity layer for optional lightweight services, but registration does not establish compute availability or a competitive compute marketplace.",
+  "baseline": "Existing decentralized compute marketplaces Akash and Golem, and ordinary VPS or federated services.",
+  "method": "Inspect pinned current Core RPC and tests, actual installation repository, recent Sentry draft PRs and competitor primary documentation; model hypothetical incremental capacity economics; no node access.",
+  "metric": "Separate registration, compute, and security claims; compute four conditional scenarios with two arithmetic checks; identify falsifiable opportunity and explicit negative result.",
+  "stopping_rule": "Stop after source screen and arithmetic; no service deployment, collateral or expenditure.",
+  "sources": [
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/rpcevo.cpp#L25-L75",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/test/functional/rpc_protx_capabilities.py",
+    "https://github.com/syscoin/Masternode-Install-Script/blob/master/README.md",
+    "https://github.com/syscoin/syscoin/pull/647",
+    "https://github.com/syscoin/syscoin/pull/642",
+    "https://github.com/syscoin/syscoin/pull/639",
+    "https://akash.network/docs/providers/getting-started/hardware-requirements/",
+    "https://docs.golem.network/docs/golem/overview/provider",
+    "https://akash.network/docs/learn/core-concepts/providers-leases/"
+  ],
+  "results": "Core protx_capabilities returns signing schema, tip identity, collateral and activation rules, not spare resources. Current source sets PQ activation and preparation false. Install guide lists 2 cores/4 GB RAM minimum, 4 cores/8 GB preferred; no GPU requirement. Recent Sentry drafts concern authentication and signing, no active runtime compute interface demonstrated. Generic AI compute marketplace not recommended. Investigate optional independent monitoring/verification using separately consented operator identity and isolated capacity only if cheaper/easier than existing providers.",
+  "limitations": "No live hardware census, available capacity, actual prices, benchmark, participation evidence or proof of comparative advantage. Installer requirements not enforced resource guarantees; PQ draft status may change. $5/month and 730h are illustrative assumptions, not market quotes or actual costs. Core-hour model ignores utilization losses and demand. Do not allocate existing consensus resources or access operator keys.",
+  "reproduction": "Review linked source and PR revisions; compute break-even incremental expense divided by assumed sellable core-hours; benchmark synthetic non-consensus workload on isolated local hardware only after defining equal service guarantees.",
+  "review": "Independent review pending."
+}

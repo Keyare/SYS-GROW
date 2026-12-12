@@ -1,0 +1,36 @@
+{
+  "rows": [
+    {
+      "name": "copied card code",
+      "bearerAccept": true,
+      "issuerKeyAccept": false,
+      "sharedLedgerAccept": false
+    },
+    {
+      "name": "authorized purchase",
+      "bearerAccept": true,
+      "issuerKeyAccept": true,
+      "sharedLedgerAccept": true
+    },
+    {
+      "name": "stolen account/key",
+      "bearerAccept": true,
+      "issuerKeyAccept": true,
+      "sharedLedgerAccept": true
+    },
+    {
+      "name": "already redeemed",
+      "bearerAccept": false,
+      "issuerKeyAccept": false,
+      "sharedLedgerAccept": false
+    },
+    {
+      "name": "merchant insolvent",
+      "bearerAccept": false,
+      "issuerKeyAccept": false,
+      "sharedLedgerAccept": false
+    }
+  ],
+  "assertions": 6,
+  "limitations": "Ideal authorization and serialized state; no crypto, actual transactions, attack testing or measured fraud rates. Stolen account means valid authorization by attacker."
+}

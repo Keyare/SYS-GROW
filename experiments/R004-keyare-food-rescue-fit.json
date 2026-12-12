@@ -1,0 +1,26 @@
+{
+  "id": "R004-keyare-food-rescue-fit",
+  "status": "completed",
+  "hypothesis": "Existing donation matching meets the basic coordination requirement; partial donation pickup is a plausible residual workflow gap but no public-ledger requirement is established.",
+  "baseline": "Second Harvest donation app and Too Good To Go surplus marketplace; conventional shared reservation database or donor-approved splitting.",
+  "method": "Review dated Canadian sector-level evidence, official classification, current provider workflow and published competing product descriptions. Bound to this subsector and three upstream release/branch snapshots; do not make new production claims.",
+  "metric": "Documented workflow constraints, evidenced unmet requirements for an independent ledger, and explicit decision gate.",
+  "stopping_rule": "Stop after identifying the incumbent workflow constraint and whether an independent ledger is required; do not promote without direct user evidence and equivalent comparative benchmarks.",
+  "sources": [
+    "https://www23.statcan.gc.ca/imdb/p3VD.pl?CLV=2&CPV=722&CST=27012022&CVD=1369848&Function=getVD&MLV=5&TVD=1369825",
+    "https://www.secondharvest.ca/post/new-report-from-second-harvest-reveals-canadas-58-billion-food-waste-problem",
+    "https://agriculture.canada.ca/en/department/initiatives/food-policy-canada-five-year-report-2019-2024",
+    "https://www.secondharvest.ca/programs/app",
+    "https://www.secondharvest.ca/get-involved/get-food",
+    "https://www.toogoodtogo.com/en-ca/impact-report",
+    "https://github.com/syscoin/syscoin/blob/1b3fbed971ce8ef2e7df536a0ade8cc193a935cc/src/kernel/chainparams.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/test/functional/feature_nevm_data.py",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/eth/nevm_pair_test.go",
+    "https://github.com/syscoin/go-ethereum/blob/6efc8d3e96fe1db83296e8a9f11e709a7da1d6dd/params/config.go",
+    "https://github.com/syscoin/zksync-os-server/blob/58c4e54d39bc2edb0ad36faf1bd7b1e054e96f3e/docs/audits/syscoin-v32-mainnet-deployment-plan.md"
+  ],
+  "results": "Documented whole-donation pickup rule; no evidence that split pickup is frequent, that users would pay for it, or that a blockchain improves it. Basic matching is already implemented by established providers. Reject generic blockchain matching; retain partial-pickup hypothesis only as technology-neutral research.",
+  "limitations": "National food loss estimate covers entire supply chain, not NAICS 722 or addressable revenue. Provider claims are not independent demand measurements. No user testing, live RPC, upstream build, comparative cost measurement or production activation verification.",
+  "reproduction": "Open sources, verify 2024 estimates and current FAQ whole-donation rule, inspect pinned source paths and reassess decision when direct evidence changes.",
+  "review": "pending"
+}

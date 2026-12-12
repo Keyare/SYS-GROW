@@ -1,0 +1,23 @@
+{
+  "id": "R004-keyare-bitcoin-checkpoint-fit",
+  "status": "completed",
+  "hypothesis": "Native consensus-integrated checkpoint lookups could reduce application-level relay maintenance for Bitcoin-aware rules, but only if their security and available history meet the same requirements as alternatives.",
+  "baseline": "Existing on-chain Bitcoin light clients and off-chain node APIs; separately compare historical BTC Relay failure and modern Atomiq design.",
+  "method": "Inspect pinned precompile implementation and activation selection, compare alternative architecture, run deterministic gas arithmetic checks; distinguish native checkpoint lookup from full transaction verification.",
+  "metric": "Four arithmetic checks pass; identify competitive counterfactual and missing data; no recommendation absent equivalent-service benchmark.",
+  "stopping_rule": "Stop at source-backed screen and calculation; no mainnet writes or wallets.",
+  "sources": [
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/core/vm/contracts.go#L1255-L1359",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/core/vm/contracts.go#L157-L178",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/params/protocol_params.go#L174-L178",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/params/config.go#L75-L100",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/core/evm.go#L154-L181",
+    "https://docs.atomiq.exchange/overview/core-primitives/bitcoin-light-client/",
+    "https://www.threshold.network/blog/simplified-payment-verification-spv",
+    "https://github.com/ethereum/btcrelay"
+  ],
+  "results": "Nexus-selected precompiles 0x64/0x65/0x66 provide hash-to-index, last index, index-to-hash. Mainnet Nexus configured at 692846, live activation not independently checked. Gas is 4500+1000*k per batch up to 100; 100 items cost 104500 versus 550000 for separate precompile calls (81% reduction). Four arithmetic checks passed in JS tool. Zero output can mean absent callback or missing checkpoint. Cannot infer Bitcoin tx inclusion, checkpoint cadence, trust equivalence or total-cost advantage.",
+  "limitations": "No runtime verification, EVM call overhead, deployment fees, actual gas price, checkpoint update cost or modern relay benchmark. No demonstrated demand; Bitcoin-aware requirements narrow. Historical BTC Relay abandonment does not establish current competitor inferiority.",
+  "reproduction": "node tools/r004_checkpoint_gas.cjs; inspect pinned sources, verify live chain identity/height and read-only calls in isolated environment, compare equivalent checkpoint and transaction inclusion workflows with competing light client and ordinary APIs.",
+  "review": "Independent review pending."
+}

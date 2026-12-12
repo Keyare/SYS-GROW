@@ -1,0 +1,22 @@
+{
+  "id": "R004-keyare-da-distinctive-fit",
+  "status": "completed",
+  "hypothesis": "Short retention may reduce ideal raw storage for temporary shared workloads; an existing Syscoin archive makes a generic verifier duplicative. Neither establishes competitive superiority.",
+  "baseline": "Existing PoDA offline verifier and generic opportunity shortlist; compare Celestia, Ethereum and conventional signed/object storage.",
+  "method": "Inspect pinned Core constants and pruning code; compare documented competitor windows and existing public SyscoinHub archive; compute constant-flow raw payload retention model.",
+  "metric": "Calculate ideal retained payload GiB per 1 GiB/day, record equivalent-service gaps and classify application fit.",
+  "stopping_rule": "Stop after source screen and arithmetic; no product recommendation without measured equivalent-service advantage.",
+  "sources": [
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/primitives/transaction.h#L69-L74",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/services/nevmconsensus.cpp#L199-L246",
+    "https://docs.celestia.org/learn/celestia-101/retrievability/",
+    "https://eips.ethereum.org/EIPS/eip-4844",
+    "https://ethereum.org/developers/docs/scaling/optimistic-rollups/",
+    "https://syscoinhub.com/agent6_poda_archive.html",
+    "https://syscoinhub.com/dashboard.html"
+  ],
+  "results": "Core source sets 2 MiB blob, 32 blobs/block, 21600s expiry and 7200s recent mandatory-data window. At 1 GiB/day, hypothetical ideal payload footprints 0.25 GiB for six hours, 7 GiB for seven days, 18.2044 GiB for 4096 Ethereum epochs at 32 slots x 12 seconds. These are different service windows, not equivalent performance. SyscoinHub advertises an existing archive/verifier, including Keccak/BLAKE2s. Generic standalone verifier rejected as a commercial differentiator; temporary multi-party workloads remain speculative.",
+  "limitations": "No fee, actual storage, throughput, live availability, security equivalence or customer demand measurements. Competitor windows cover different node/protocol obligations; this is arithmetic not a benchmark. Existing archive description self-reported; code and operation not independently verified. Shorter retention requires compensating archive for longer user recovery.",
+  "reproduction": "Inspect linked code and standards; multiply data rate by window duration; benchmark equal retention/recovery SLA and security assumptions using isolated synthetic workloads and competing conventional storage before recommending.",
+  "review": "Independent review pending."
+}

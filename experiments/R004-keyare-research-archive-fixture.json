@@ -1,0 +1,17 @@
+{
+  "id": "R004-keyare-research-archive-fixture",
+  "status": "completed",
+  "hypothesis": "A batch commitment and mirrored records can verify research-event integrity after the original data source is lost.",
+  "baseline": "Previous arithmetic-only batch model; conventional signed transparency logs and Git archives with Bitcoin anchoring remain strong controls.",
+  "method": "Build domain-separated SHA256 binary Merkle tree padded with a dedicated empty hash; commit event count and root. Generate 1000 synthetic event records and inclusion proofs, write independent temporary files, delete only original fixture file, reload mirror, verify all records against retained trusted commitment. Exercise negative cases and missing index detection.",
+  "metric": "14 assertions, 1000/1000 verified, 320 sibling bytes, compact JSON mirror size and single-run local timings.",
+  "stopping_rule": "Stop at local synthetic verification, no chain write or production integration.",
+  "sources": [
+    "https://github.com/Keyare/SYS-GROW/blob/8b8ba2f7c97e192b4d4574147160dabbe99c4218/research/journal/R004-permanent-research-checkpoint.md",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/txoutproof.cpp#L22-L175"
+  ],
+  "results": "14/14 passed in actual local Python execution; all 1000 records verified after deletion of synthetic original file. 32-byte commitment, 320-byte sibling path, 813781-byte compact JSON mirror with individual proofs. Build 0.00458s, verify all 0.01256s, single local run not comparative benchmark. Missing index detected, no recovery of absent contents.",
+  "limitations": "No Syscoin transaction, independently validated chain state, signatures, finality, actual remote archive, original repository deletion or scientific evidence verification. Trusted root assumed. Hashes do not recover lost content. Fixed schema serialization is not general JCS. Redundant per-record proof storage may be inefficient; compare whole-batch reconstruction. No distinctive advantage established.",
+  "reproduction": "python tools/r004_research_archive.py; local executed file SHA256 62e5a6a2871cf56ab697f1429ab921421fdd99706968149452ed619f8b17d4c5. Compare root and checks, not timing.",
+  "review": "Independent review pending."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "R004-keyare-regtest-commitment",
+  "status": "completed",
+  "hypothesis": "A synthetic archive digest can be committed in an isolated regtest coinbase output, with native transaction inclusion accepted only while its block belongs to the active chain.",
+  "baseline": "Offline archive proof and official release native signature fixture",
+  "method": "Reuse checksum-pinned v5.1.3 release and wallet-disabled loopback namespace; run original identity checks, mine one local regtest block via raw OP_RETURN descriptor, inspect coinbase script, obtain and verify transaction proof, invalidate block and check exact stale-proof error, reconsider and verify again.",
+  "metric": "Six additional native checks; all original seven must still pass.",
+  "stopping_rule": "Stop after bounded CI or any isolation/verification failure. No actual wallet, mainnet or testnet transaction, funds, deployment or public service.",
+  "sources": [
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/mining.cpp#L211-L244",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/txoutproof.cpp#L123-L165",
+    "https://github.com/Keyare/SYS-GROW/actions/runs/48930362631",
+    "https://github.com/Keyare/SYS-GROW/actions/runs/48930577125",
+    "https://github.com/Keyare/SYS-GROW/actions/runs/48930577138",
+    "https://github.com/Keyare/SYS-GROW/actions/runs/48930705628",
+    "https://github.com/Keyare/SYS-GROW/actions/runs/48930705751"
+  ],
+  "results": "First release-backed run 48930577125 failed after invalidateblock at getbestblockhash: CLI emits a raw string, harness attempted json.loads and raised JSONDecodeError. Checksum verified and execution reached stale-block test; overall assertions not yet established. Corrected explicit raw-text handling for both hash and proof RPCs. Rerun pending. Repository validation run 48930577138 passed. Corrected rerun 48930705628, job 150491998930, at 2026-12-12T04:26:23Z: release checksum OK, all 13 named RPC assertions true (7 identity/isolation, 6 commitment/active-chain). Repository validation run 48930705751 passed. Stopping rule met.",
+  "limitations": "Uses a synthetic regtest coinbase script, not an ordinary production transaction or fee measurement. No actual ChainLock finality, AuxPoW security comparison, external archival retrieval or live node enrollment. No production recommendation.",
+  "reproduction": "Run PR's isolated Syscoin release identity fixture workflow; inspect full job results. Wallet-disabled regtest only.",
+  "review": "Independent review pending."
+}

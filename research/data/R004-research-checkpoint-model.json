@@ -1,0 +1,51 @@
+{
+  "rows": [
+    {
+      "events": 1,
+      "individual_commitment_bytes": 32,
+      "batched_commitment_bytes": 32,
+      "proof_sibling_bytes": 0,
+      "anchor_transactions_individual": 1,
+      "anchor_transactions_batch": 1
+    },
+    {
+      "events": 10,
+      "individual_commitment_bytes": 320,
+      "batched_commitment_bytes": 32,
+      "proof_sibling_bytes": 128,
+      "anchor_transactions_individual": 10,
+      "anchor_transactions_batch": 1
+    },
+    {
+      "events": 100,
+      "individual_commitment_bytes": 3200,
+      "batched_commitment_bytes": 32,
+      "proof_sibling_bytes": 224,
+      "anchor_transactions_individual": 100,
+      "anchor_transactions_batch": 1
+    },
+    {
+      "events": 1000,
+      "individual_commitment_bytes": 32000,
+      "batched_commitment_bytes": 32,
+      "proof_sibling_bytes": 320,
+      "anchor_transactions_individual": 1000,
+      "anchor_transactions_batch": 1
+    },
+    {
+      "events": 10000,
+      "individual_commitment_bytes": 320000,
+      "batched_commitment_bytes": 32,
+      "proof_sibling_bytes": 448,
+      "anchor_transactions_individual": 10000,
+      "anchor_transactions_batch": 1
+    }
+  ],
+  "ratio_range_percent": [
+    36.36544190665342,
+    41.1214953271028
+  ],
+  "mainnet_target_seconds": 150,
+  "daily_expected_blocks": 576,
+  "limitations": "Synthetic batch payload counts only; no fees, tx size, actual Merkle generation, live RPC, finality or retrieval measured."
+}

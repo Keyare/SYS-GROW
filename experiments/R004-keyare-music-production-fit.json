@@ -1,0 +1,29 @@
+{
+  "id": "R004-keyare-music-production-fit",
+  "status": "completed",
+  "hypothesis": "Artist-controlled interoperable production may address control and consent concerns; only multi-operator shared state may require Syscoin, subject to comparative evidence.",
+  "baseline": "Suno Studio, REAPER tools, DDEX RIN, C2PA, Kits artist licensing, Audius, conventional federated job queue.",
+  "method": "Review dated surveys, product documentation, standards, public proposal and previously pinned upstream source; separate local audio production from optional coordination layer.",
+  "metric": "Identify grounded user problems, competing implementations and explicit counterfactual for each concept; no recommendation without distinctive fit.",
+  "stopping_rule": "Stop after source screening and preregister synthetic experiment; no private materials or deployments.",
+  "sources": [
+    "https://www.mu.se/posts/muse-group-ai-survey",
+    "https://musiciansunion.org.uk/news/uk-music-report-reveals-music-creators-thoughts-on-ai",
+    "https://www.cisac.org/Newsroom/society-news/nordic-digital-music-survey-2026-consumers-demand-control-over-ai-generated",
+    "https://newsroom-deezer.com/2026/11/ai-music-labeling-deezer-ipsos-survey/",
+    "https://help.suno.com/en/articles/13670529",
+    "https://www.reddit.com/r/aiMusic/comments/1y94dt0/white_paper_a_decentralized_multisharded/",
+    "https://github.com/m-malandro/composers-assistant-REAPER",
+    "https://ddex.net/standards/recording-information-notification/",
+    "https://spec.c2pa.org/specifications/specifications/2.4/music/guidance_applying_content_credential_music_assets.html",
+    "https://support.google.com/youtube/answer/17124251?hl=en-333",
+    "https://app.kits.ai/tracks",
+    "https://docs.audius.co/learn/concepts/protocol/",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/primitives/transaction.h#L69-L74",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/params/config.go#L75-L100"
+  ],
+  "results": "Existing standards support portable provenance; Suno Studio native VST/AU gap confirmed by help docs; one similar decentralized concept publicly proposed. Five hypotheses screened, no distinct advantage established. Recommend exploring provider interoperability only, not claiming validated commercial prospect.",
+  "limitations": "Survey populations differ and sponsor bias possible; no user testing, audio quality testing, implementation audit of competitors, live chain measurements, fee or legal analysis. Public post not proof of implementation or demand. No code executed.",
+  "reproduction": "Inspect listed sources and journal R004-music-production-fit.md; next compare synthetic concurrent job reservation, consent and provider recovery under identical trust assumptions.",
+  "review": "Independent review pending."
+}
