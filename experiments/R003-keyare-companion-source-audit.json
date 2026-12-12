@@ -1,0 +1,24 @@
+{
+  "id": "R003-keyare-companion-source-audit",
+  "status": "completed",
+  "hypothesis": "Current companion repository source and release evidence reveals application primitives and qualification constraints beyond Core alone.",
+  "baseline": "Core-only audit in PR 11; companion repository paths were not yet resolved.",
+  "method": "Discover actual repositories, pin default branch heads, retrieve latest release metadata, inspect Geth pairing and Bitcoin checkpoint tests and zkSYS staking contract and deployment/qualification records.",
+  "metric": "Identify source paths and readiness caveats for each candidate primitive; no unsupported live activation claim.",
+  "stopping_rule": "Stop after bounded read-only source audit; defer compilation, independent runtime tests and comparative benchmarks.",
+  "sources": [
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/eth/nevm_pair_test.go",
+    "https://github.com/syscoin/go-ethereum/blob/8b32566e0c4305dcaf07c1753e9f336db4a25d88/core/vm/contracts_syscoin_btc_checkpoint_test.go",
+    "https://github.com/syscoin/go-ethereum/releases/tag/v5.1.0",
+    "https://github.com/syscoin/zksync-os-server/blob/58c4e54d39bc2edb0ad36faf1bd7b1e054e96f3e/docs/audits/syscoin-v32-mainnet-deployment-plan.md",
+    "https://github.com/syscoin/zksync-os-server/blob/58c4e54d39bc2edb0ad36faf1bd7b1e054e96f3e/docs/audits/syscoin-v32-airbender-os-settlement-2026-11-17.md",
+    "https://github.com/syscoin/zksync-os-server/blob/58c4e54d39bc2edb0ad36faf1bd7b1e054e96f3e/contracts/src/zksys/ZkSysNativeStakingVault.sol",
+    "https://github.com/syscoin/zksync-os-server/releases/tag/v0.24.5",
+    "https://github.com/SYS-Labs/rollux/tree/c130eda3e882ad5c7dd8016d9168b33597d305f4",
+    "https://github.com/syscoin/latticefold/tree/3854e5f94221a83756865bace50cf31562b1876e"
+  ],
+  "results": "Identified syscoin/go-ethereum, syscoin/zksync-os-server, SYS-Labs/rollux and syscoin/latticefold. Geth test source covers Core/NEVM pairing and batched Bitcoin checkpoint lookup. zkSYS source includes native staking weight registry integration; mainnet plan is explicitly draft and November 17 review recommends testnet. Latest server release ports testnet verifier to Airbender V2. Prioritize read-only diagnostics and local fixtures, not production deployment.",
+  "limitations": "Default branch source not necessarily in latest released binaries. No independent execution, chain-height verification, live contract address or deployed reward rate verification. Repository age alone does not prove Rollux operation or inactivity. LatticeFold metadata only.",
+  "reproduction": "Inspect pinned sources and latest tags; independently build and run Go test targets and Solidity staking tests in isolated environment. Validate chain parameters and actual deployments before any network claim.",
+  "review": "Independent review pending."
+}

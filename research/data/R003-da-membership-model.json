@@ -1,0 +1,65 @@
+{
+  "window": 3,
+  "blocks": [
+    [
+      "a"
+    ],
+    [
+      "a",
+      "b"
+    ],
+    [],
+    []
+  ],
+  "rows": [
+    {
+      "height": 1,
+      "legacyA": true,
+      "countedA": true,
+      "legacyB": false,
+      "countedB": false
+    },
+    {
+      "height": 2,
+      "legacyA": true,
+      "countedA": true,
+      "legacyB": true,
+      "countedB": true
+    },
+    {
+      "height": 3,
+      "legacyA": true,
+      "countedA": true,
+      "legacyB": true,
+      "countedB": true
+    },
+    {
+      "height": 4,
+      "legacyA": false,
+      "countedA": true,
+      "legacyB": true,
+      "countedB": true
+    }
+  ],
+  "assertions": 5,
+  "nominalIndexDays": 86.80729166666667,
+  "nominalPayloadHours": 6,
+  "gasExamples": [
+    {
+      "n": 1,
+      "precompileOnly": 1400,
+      "individualColdStorageWriteAndRead": 24200
+    },
+    {
+      "n": 100,
+      "precompileOnly": 140000,
+      "individualColdStorageWriteAndRead": 2420000
+    },
+    {
+      "n": 1000,
+      "precompileOnly": 1400000,
+      "individualColdStorageWriteAndRead": 24200000
+    }
+  ],
+  "limitations": "Abstract membership model, not upstream execution. Gas components exclude posting, call overhead, calldata, batching, proofs, gas-price conversion, deployment, and state lifetime equivalence."
+}

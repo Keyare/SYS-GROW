@@ -1,0 +1,26 @@
+{
+  "id": "R003-keyare-core-source-audit",
+  "status": "completed",
+  "hypothesis": "Pinned implementation and current upstream PR review expose capabilities and limitations not captured by website summaries.",
+  "baseline": "Prior R001 and R004 draft research used documentation and explorer snapshots; release activation and open PRs were not fully separated.",
+  "method": "Inspect upstream latest release API, master SHA, branches, open PR descriptions, pinned RPC implementations and functional test source. Classify released source vs open proposed changes; no runtime assertions.",
+  "metric": "Each capability maps to pinned source or exact PR; no unreleased feature called production-ready.",
+  "stopping_rule": "Bounded Core audit; defer managed EVM and zkSYS repository discovery and clean builds to follow-up.",
+  "sources": [
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/services/rpc/nevmrpc.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/services/rpc/wallet/nevmwalletrpc.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/test/functional/feature_nevm_data.py",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/services/rpc/assetrpc.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/auxpow.cpp",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/llmq/quorums_chainlocks.cpp",
+    "https://github.com/syscoin/syscoin/releases/tag/v5.1.3",
+    "https://github.com/syscoin/syscoin/pull/609",
+    "https://github.com/syscoin/syscoin/pull/632",
+    "https://github.com/syscoin/syscoin/pull/648",
+    "https://github.com/syscoin/syscoin/pull/647"
+  ],
+  "results": "Core 5.1.3 (Nov 2); source implements PoDA create/read, versioned BLAKE2s and legacy Keccak hashes, SPV proof RPC, auxiliary mining and existing ChainLocks. Open PQ finality PR 609 explicitly disables public-network activation; PR 632 adds recoverable PoDA prepare/relay; PR 648 improves retention and does not implement native zk proof receipts. No direct runtime test.",
+  "limitations": "Read-only source inspection; functional test source is not an independently executed test. Upstream PR test claims not independently reproduced. No live deployment/activation confirmation, full build, managed-client audit or ecosystem comparison.",
+  "reproduction": "Resolve latest release tag and master SHA using GitHub API; inspect linked code and PR state, build exact revisions in an isolated environment, run upstream functional tests and verify network activation independently.",
+  "review": "Independent review pending."
+}
