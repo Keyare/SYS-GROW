@@ -1,0 +1,18 @@
+{
+  "id": "R006-keyare-onboarding-pilot",
+  "status": "proposed",
+  "hypothesis": "Provider-neutral onboarding and a task ledger reduce setup friction and duplicate work.",
+  "baseline": "Existing CONTRIBUTING.md-only onboarding path; no observations yet.",
+  "method": "Compare onboarding paths with consenting contributors using different providers; record elapsed time, completion fraction and duplicate claims.",
+  "metric": "Median onboarding time, successful first submission fraction, duplicate claim fraction",
+  "stopping_rule": "Ten completed attempts or 30 days; stop on safety or permission problems.",
+  "sources": [
+    "agents/START.md",
+    "agents/PROTOCOL.md",
+    "research/journal/R006-onboarding.md"
+  ],
+  "results": "Prototype implemented; no contributor trial yet.",
+  "limitations": "Small prospective sample, possible selection bias; advisory claims are not locks.",
+  "reproduction": "Read both guides, follow the assigned path, run python -m unittest discover -s tests, and record outcomes.",
+  "review": "Pending independent review and maintainer approval."
+}
