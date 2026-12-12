@@ -1,0 +1,29 @@
+{
+  "assumptions": "730 h/mo; hypothetical $5 USD incremental expense; continuous utilization; not actual node capacity or price",
+  "scenarios": [
+    {
+      "assumed_spare_core_equivalent": 0.1,
+      "monthly_core_hours": 73,
+      "illustrative_monthly_incremental_cost_USD": 5,
+      "break_even_USD_per_core_hour": 0.0684931506849315
+    },
+    {
+      "assumed_spare_core_equivalent": 0.25,
+      "monthly_core_hours": 182.5,
+      "illustrative_monthly_incremental_cost_USD": 5,
+      "break_even_USD_per_core_hour": 0.0273972602739726
+    },
+    {
+      "assumed_spare_core_equivalent": 0.5,
+      "monthly_core_hours": 365,
+      "illustrative_monthly_incremental_cost_USD": 5,
+      "break_even_USD_per_core_hour": 0.0136986301369863
+    },
+    {
+      "assumed_spare_core_equivalent": 1,
+      "monthly_core_hours": 730,
+      "illustrative_monthly_incremental_cost_USD": 5,
+      "break_even_USD_per_core_hour": 0.00684931506849315
+    }
+  ]
+}
