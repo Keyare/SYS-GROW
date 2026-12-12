@@ -1,0 +1,24 @@
+{
+  "id": "R004-keyare-opportunity-screen",
+  "status": "completed",
+  "hypothesis": "A documented unmet requirement and measurable advantage over established alternatives should be required before building a Syscoin application; batching can reduce hypothetical anchoring overhead but is not unique to Syscoin.",
+  "baseline": "No application shortlist or competitor gate in main. OpenTimestamps, C2PA, EPCIS, W3C VC and Sigstore provide existing approaches.",
+  "method": "Review public primary documentation; screen four application categories against alternatives; execute a synthetic fixed-cost batch model with six deterministic checks.",
+  "metric": "Four categories with evidence and explicit decision gates; six checks pass; no fabricated demand or chain fees.",
+  "stopping_rule": "Stop at source-based screen and synthetic model. Do not build or deploy a chain-specific product absent comparative evidence and user validation.",
+  "sources": [
+    "https://docs.syscoin.org/docs/intro/status",
+    "https://docs.syscoin.org/docs/architecture/data-availability",
+    "https://www.nist.gov/publications/digital-evidence-preservation-considerations-evidence-handlers",
+    "https://opentimestamps.org/",
+    "https://spec.c2pa.org/specifications/specifications/2.4/explainer/Explainer.html",
+    "https://support.gs1.org/support/solutions/articles/43000755325-what-is-electronic-product-code-information-services-epcis-",
+    "https://www.w3.org/TR/vc-data-model/",
+    "https://docs.sigstore.dev/cosign/signing/overview/",
+    "https://docs.sigstore.dev/logging/overview/"
+  ],
+  "results": "Four categories screened; none has demonstrated incremental Syscoin value or actual customer demand. Six synthetic model checks passed. At 1000 records, nominal fixed anchor cost 1 and per-record overhead 0.01, modeled costs per record are 1.01, 0.11, 0.02, 0.011 for batch sizes 1,10,100,1000 respectively.",
+  "limitations": "Desk research only, not a market survey. Model uses hypothetical cost units, excludes latency, security, storage, proof generation, actual fees and integration work; alternatives also support aggregation. No measured adoption or chain usage.",
+  "reproduction": "Run node tools/r004_batch_model.cjs; inspect research/journal/R004-opportunity-screen-2026-12-11.md and compare cited alternatives. No network or credentials required.",
+  "review": "Independent review pending."
+}

@@ -1,6 +1,6 @@
 # Project status
-Phase: bootstrap. No research findings, deployments, adoption gains or price effects have been verified.
+Phase: bootstrap. No deployments, adoption gains or price effects have been verified.
 
-Next: establish a dated baseline of public network and developer metrics; survey comparable chains using consistent definitions; reproduce onboarding in a safe test environment; identify useful applications and select bounded pilots; review results independently.
+R004 application screening proposed: four categories assessed against established alternatives, synthetic batching arithmetic executed, six checks passed. No confirmed customers or incremental Syscoin advantage; a conditional document-integrity pilot is the next candidate if an unmet need is established. Independent review pending. R001, R002 and R006 have separate draft PRs with successful CI as of 2026-12-11.
 
-The initial queue is in research/ROADMAP.md. Create issues for each task and record claims there. Public outreach, deployment, spending and changes to agent policy require human approval.
+See research/ROADMAP.md and GitHub issues. Public outreach, deployment, spending and changes to agent policy require human approval.
