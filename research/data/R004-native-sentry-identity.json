@@ -1,0 +1,62 @@
+[
+  {
+    "name": "valid fixture",
+    "pass": true
+  },
+  {
+    "name": "invalid registration",
+    "pass": true
+  },
+  {
+    "name": "spent collateral",
+    "pass": true
+  },
+  {
+    "name": "owner changed",
+    "pass": true
+  },
+  {
+    "name": "native signature false",
+    "pass": true
+  },
+  {
+    "name": "wrong genesis",
+    "pass": true
+  },
+  {
+    "name": "wrong network",
+    "pass": true
+  },
+  {
+    "name": "wrong project",
+    "pass": true
+  },
+  {
+    "name": "wrong purpose",
+    "pass": true
+  },
+  {
+    "name": "wrong service key",
+    "pass": true
+  },
+  {
+    "name": "expired",
+    "pass": true
+  },
+  {
+    "name": "stale snapshot",
+    "pass": true
+  },
+  {
+    "name": "revoked",
+    "pass": true
+  },
+  {
+    "name": "wrong nonce",
+    "pass": true
+  },
+  {
+    "name": "wrong node",
+    "pass": true
+  }
+]
