@@ -1,0 +1,21 @@
+{
+  "id": "R001-keyare-source-capability-audit",
+  "status": "completed",
+  "hypothesis": "A release-and-branch source audit reveals capability differences hidden by a default-branch or website-only survey.",
+  "baseline": "R001 snapshot relied partly on documentation and master release metadata.",
+  "method": "Read GitHub release, branch, PR and commit metadata; inspect pinned released chain parameters and transaction constants, launch consensus parameters, payment documentation and merge diff.",
+  "metric": "Capability classifications with pinned source and explicit live-verification limitations.",
+  "stopping_rule": "Stop after initial audit of Core and metadata of paired projects; defer builds and live deployment verification.",
+  "sources": [
+    "https://github.com/syscoin/syscoin/blob/v5.1.3/src/kernel/chainparams.cpp",
+    "https://github.com/syscoin/syscoin/blob/v5.1.3/src/primitives/transaction.h",
+    "https://github.com/syscoin/syscoin/commit/d46eb8868f5c8dd6848e48a3ef10605975ea128f",
+    "https://github.com/syscoin/syscoin/pull/609",
+    "https://github.com/syscoin/syscoin/pull/648",
+    "research/journal/R001-source-capability-audit-2026-12-11.md"
+  ],
+  "results": "Released PoDA limits and activation parameters identified; newer launch branch contains recovery changes and PQ activation defaults remain unset. Distinct research opportunities identified but not validated.",
+  "limitations": "No upstream compilation, full CI qualification, live RPC or deployed verifier inspection. Bacon exact repository unresolved. Some staged features classified from PR descriptions only, not independently verified implementations.",
+  "reproduction": "Open pinned source paths and PRs in the journal; verify exact release and branch SHA, activation parameters, call sites, tests and live deployment separately.",
+  "review": "Independent review pending."
+}
