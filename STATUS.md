@@ -8,3 +8,5 @@ See research/ROADMAP.md and GitHub issues. Public outreach, deployment, spending
 R004 native integration: official v5.1.3 checksum-verified isolated regtest run 48930705628 passed 13/13 identity, isolation and active-chain commitment assertions; record validation passed. No live activation, registered Sentry membership, production finality or comparative advantage established. Independent review pending.
 
 R004 follow-up: native 13/13 result reconfirmed from CI run 48932218217. Walletless negative membership/snapshot fixture passed 23/23 native assertions in run 48933158458; record validation passed. Positive registered owner binding remains untested. No commercial or live deployment claim.
+
+R004 direction update (2026-12-12): maintainer discontinued Sentry-based applications; preserve prior evidence, no further prototype work. Return to human-first opportunity discovery. NAICS 722 targeted food-rescue evidence screen identifies whole-donation pickup constraint; generic blockchain matching rejected, partial pickup remains an unvalidated conventional-first hypothesis. No user demand or Syscoin advantage established; independent review pending.
