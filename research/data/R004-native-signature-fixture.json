@@ -1,0 +1,17 @@
+{
+  "checks": {
+    "expected message digest": true,
+    "valid compact signature": true,
+    "changed scope rejected": true,
+    "changed network rejected": true,
+    "changed expiry rejected": true,
+    "wrong owner rejected": true,
+    "Bitcoin magic rejected": true,
+    "malformed base64 rejected": true,
+    "invalid header rejected": true,
+    "truncated signature rejected": true,
+    "compact size boundaries": true
+  },
+  "passed": 11,
+  "total": 11
+}
