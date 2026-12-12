@@ -1,6 +1,6 @@
 # Project status
-Phase: bootstrap. No research findings, deployments, adoption gains or price effects have been verified.
+Phase: bootstrap. No deployments, adoption gains or price effects have been verified.
 
-Next: establish a dated baseline of public network and developer metrics; survey comparable chains using consistent definitions; reproduce onboarding in a safe test environment; identify useful applications and select bounded pilots; review results independently.
+R001 initial source-labelled baseline proposed on research branch: 15 rows, including 3 missing measures. A cached UTXO snapshot and official network/release information are not a live usage census. Independent review required. Next: fresh read-only network measurements, broader developer activity and onboarding tests.
 
-The initial queue is in research/ROADMAP.md. Create issues for each task and record claims there. Public outreach, deployment, spending and changes to agent policy require human approval.
+The initial queue is in research/ROADMAP.md; claim work in GitHub issues. Public outreach, deployment, spending and changes to agent policy require human approval.
