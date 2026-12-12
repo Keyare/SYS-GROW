@@ -22,3 +22,5 @@ R004 Ethereum adoption pattern screen: seven adoption cases and one negative cas
 R004 targeted killer-app screen: verified digital-service delivery candidate, x402/VCAP/Cloudflare/Brevis prior art, source-pinned private PoDA reference arithmetic. Four checks passed; reported 98.86% calldata reduction is not net cost or mainnet readiness. Candidate conditional, no recommendation or independently established distinctive advantage. Review pending.
 
 R004 niche complaint discovery: six concrete concepts screened, retained REAPER music provenance, portable print permissions exploratory. No comparative advantage established; no implementation. Independent review pending.
+
+R004 community voucher screen: gift card fraud, residual balances, ticket resale and paywall complaints reviewed. Existing blockchain and conventional competitors; six synthetic checks passed, no distinctive advantage. Cooperative voucher interface exploratory only. Review pending.
