@@ -1,0 +1,21 @@
+{
+  "id": "R004-keyare-music-coordination-screen",
+  "status": "completed",
+  "hypothesis": "A music-production network should keep audio off-chain; serialized job semantics alone cannot distinguish conventional queue from shared on-chain registry.",
+  "baseline": "AudioGridder network plugins, ReaMesh P2P collaboration, conventional transactional queues and Akash compute market.",
+  "method": "Source comparison and synthetic 4-minute stereo PCM transfer arithmetic; exercise same abstract serialized job state machine in both roles for reservation, expiry, reassignment and duplicate completion.",
+  "metric": "11/11 transition assertions for each role; record payload and minimum blob counts; no claim of comparative cost or distributed consensus.",
+  "stopping_rule": "Stop at synthetic behavior equivalence; defer actual deployment, network, consent and quality tests.",
+  "sources": [
+    "https://audiogridder.com/server/",
+    "https://github.com/ReaMesh/ReaMesh",
+    "https://www.reaper.fm/sdk/reascript/reascripthelp.html",
+    "https://akash.network/docs/getting-started/core-concepts/",
+    "https://www.audiomovers.com/",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/primitives/transaction.h#L69-L74"
+  ],
+  "results": "Four-minute 48kHz/24-bit stereo stem 69,120,000 bytes; 24 stems 1,658,880,000 bytes, 792 minimum 2 MiB blobs (aggregate packing). Both abstract roles passed 11/11. Existing competing tools cover remote plugins and P2P DAW collaboration. No Syscoin advantage demonstrated.",
+  "limitations": "PCM uncompressed illustrative; no actual transfer or audio files. Aggregate packing minimum, assumes full maximum blob capacity and no overhead. Identical abstract model deliberately cannot measure real concurrency, failure recovery or security; no EVM or SQL executed. No customer interviews, prices, plugin license clearance or actual audio quality verification. JS equivalent logic executed in tool; standalone Node script not yet run.",
+  "reproduction": "node tools/r004_music_coordination.cjs; inspect JSON and cited sources; independent real implementations needed for next gate.",
+  "review": "Independent review pending."
+}

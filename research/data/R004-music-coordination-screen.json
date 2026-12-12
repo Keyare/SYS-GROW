@@ -1,0 +1,45 @@
+{
+  "audio": [
+    {
+      "stereo_stems": 1,
+      "bytes": 69120000,
+      "MiB": 65.91796875,
+      "minimum_blobs": 33,
+      "minimum_full_blocks": 2,
+      "ideal_upload_seconds_at_20Mbps": 27.648
+    },
+    {
+      "stereo_stems": 8,
+      "bytes": 552960000,
+      "MiB": 527.34375,
+      "minimum_blobs": 264,
+      "minimum_full_blocks": 9,
+      "ideal_upload_seconds_at_20Mbps": 221.184
+    },
+    {
+      "stereo_stems": 24,
+      "bytes": 1658880000,
+      "MiB": 1582.03125,
+      "minimum_blobs": 792,
+      "minimum_full_blocks": 25,
+      "ideal_upload_seconds_at_20Mbps": 663.552
+    },
+    {
+      "stereo_stems": 48,
+      "bytes": 3317760000,
+      "MiB": 3164.0625,
+      "minimum_blobs": 1583,
+      "minimum_full_blocks": 50,
+      "ideal_upload_seconds_at_20Mbps": 1327.104
+    }
+  ],
+  "ideal_serialized_queue": {
+    "passed": 11,
+    "total": 11
+  },
+  "ideal_serialized_registry": {
+    "passed": 11,
+    "total": 11
+  },
+  "limitation": "Same abstract state machine; no measured implementation, network, finality or security advantage."
+}
