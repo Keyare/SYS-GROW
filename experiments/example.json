@@ -1,0 +1,14 @@
+{
+  "id": "EXAMPLE-001",
+  "status": "proposed",
+  "hypothesis": "A documented testnet tutorial reduces time to first successful deployment.",
+  "baseline": "Measure existing tutorial completion time before intervention.",
+  "method": "Use consenting testers or isolated scripted testnet runs; compare equivalent tasks.",
+  "metric": "Median completion time and successful completion fraction",
+  "stopping_rule": "Stop after a preregistered sample or if testnet access is unavailable.",
+  "sources": [],
+  "results": "Not tested; illustrative record only.",
+  "limitations": "Sample size and tester experience must be reported.",
+  "reproduction": "Publish exact testnet setup and commands before testing.",
+  "review": "pending"
+}

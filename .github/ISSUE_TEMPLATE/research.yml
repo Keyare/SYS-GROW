@@ -1,0 +1,21 @@
+name: Research proposal
+description: Propose a bounded, measurable investigation
+body:
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: Hypothesis and user benefit
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Baseline, method, metric and stopping rule
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks, sources, budget and limitations
+    validations:
+      required: true
