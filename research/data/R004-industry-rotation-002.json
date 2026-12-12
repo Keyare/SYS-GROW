@@ -1,0 +1,144 @@
+{
+  "seed": 20261212,
+  "algorithm": "32-bit LCG state=(1664525*state+1013904223) mod 2^32; choose floor(u*length), two draws per ordered sector; least covered first",
+  "mechanisms": [
+    "offline coordination",
+    "transferable entitlement",
+    "shared simulation",
+    "modular robotics",
+    "portable identity",
+    "independent audit",
+    "resource pooling",
+    "distributed recovery"
+  ],
+  "constraints": [
+    "intermittent connectivity",
+    "no shared operator",
+    "low cost",
+    "long equipment life",
+    "multiple jurisdictions",
+    "short deadlines",
+    "accessibility",
+    "privacy"
+  ],
+  "concepts": [
+    {
+      "sector": "21",
+      "prompt": "portable identity / long equipment life",
+      "concept": "Portable component compatibility identity across mine operators and independent rebuild shops",
+      "alternative": "Signed equipment records and manufacturer standards",
+      "fit": "No evidence a public registry beats signed interoperable records",
+      "decision": "exploratory"
+    },
+    {
+      "sector": "31-33",
+      "prompt": "shared simulation / intermittent connectivity",
+      "concept": "Factory simulation exchange for independent repair and machining firms to test replacement parts before fabrication",
+      "alternative": "Local CAD/CAE plus signed model packages",
+      "fit": "No blockchain need for engineering simulation; independent temporary coordination only if demonstrated",
+      "decision": "reject integration"
+    },
+    {
+      "sector": "48-49",
+      "prompt": "portable identity / intermittent connectivity",
+      "concept": "Transferable cargo-release entitlement across independently operated freight platforms",
+      "alternative": "DCSA PINT, control tracking registry and approved electronic bill of lading providers; TradeTrust",
+      "fit": "NEVM shared exclusive-control state is plausible but existing infrastructure covers the core requirement; no distinct cost or security advantage",
+      "decision": "targeted evidence screen"
+    },
+    {
+      "sector": "51",
+      "prompt": "offline coordination / intermittent connectivity",
+      "concept": "Independent audio/creative production engines with offline job packages and reconnectable authorization",
+      "alternative": "REAPER, signed local queue, P2P sync",
+      "fit": "Previously tested abstract coordination; no specific advantage",
+      "decision": "defer duplicate"
+    },
+    {
+      "sector": "53",
+      "prompt": "independent audit / short deadlines",
+      "concept": "Shared short-term emergency workshop and equipment access across unrelated lessors",
+      "alternative": "Signed reservations and conventional rental booking",
+      "fit": "Shared redemption state only if mutually distrustful lessors need it; compare clearing service",
+      "decision": "wildcard"
+    },
+    {
+      "sector": "56",
+      "prompt": "shared simulation / low cost",
+      "concept": "Waste heat and material exchange simulator for neighboring businesses",
+      "alternative": "GIS tools, industrial symbiosis exchange and ordinary matching",
+      "fit": "No need for public ledger for simulation or matching",
+      "decision": "reject integration"
+    },
+    {
+      "sector": "71",
+      "prompt": "transferable entitlement / multiple jurisdictions",
+      "concept": "Portable touring-production access and equipment credentials across independent venues",
+      "alternative": "Signed tickets, event booking, rental and credential systems",
+      "fit": "Could unify redemption state but generic NEVM and existing alternatives likely equivalent",
+      "decision": "exploratory"
+    },
+    {
+      "sector": "91",
+      "prompt": "shared simulation / short deadlines",
+      "concept": "Multi-municipality emergency-resource planning simulator",
+      "alternative": "Existing incident coordination systems, signed offline plans",
+      "fit": "No need for blockchain; chain connectivity may be poor in emergency",
+      "decision": "reject integration"
+    },
+    {
+      "sector": "11",
+      "prompt": "independent audit / intermittent connectivity",
+      "concept": "Independent farm equipment cooperative with offline service audit and verifiable shared repair queue",
+      "alternative": "Signed local logs and cooperative database",
+      "fit": "Only shared disputes without a trusted cooperative operator could justify chain use",
+      "decision": "exploratory"
+    },
+    {
+      "sector": "22",
+      "prompt": "modular robotics / privacy",
+      "concept": "Local robotic inspection of shared community utility infrastructure",
+      "alternative": "Local inspection logs and approved asset management",
+      "fit": "No ledger advantage for inspection or control; privacy constraints",
+      "decision": "reject integration"
+    },
+    {
+      "sector": "61",
+      "prompt": "modular robotics / privacy",
+      "concept": "Shared robotics learning kit pool with privacy-preserving offline lesson packs",
+      "alternative": "Library checkout and local software",
+      "fit": "No distinct capability",
+      "decision": "reject integration"
+    },
+    {
+      "sector": "72",
+      "prompt": "offline coordination / privacy",
+      "concept": "Inter-hotel disruption assistance without exposing traveler identity publicly",
+      "alternative": "Federated booking APIs and signed vouchers",
+      "fit": "Prior wildcard; offline exclusive redemption unresolved",
+      "decision": "defer duplicate"
+    }
+  ],
+  "topology": [
+    {
+      "providers": 5,
+      "full_mesh_links": 10,
+      "shared_hub_links": 5
+    },
+    {
+      "providers": 10,
+      "full_mesh_links": 45,
+      "shared_hub_links": 10
+    },
+    {
+      "providers": 20,
+      "full_mesh_links": 190,
+      "shared_hub_links": 20
+    },
+    {
+      "providers": 100,
+      "full_mesh_links": 4950,
+      "shared_hub_links": 100
+    }
+  ]
+}
