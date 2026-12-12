@@ -28,3 +28,5 @@ R004 community voucher screen: gift card fraud, residual balances, ticket resale
 R004 repair and infrastructure continuity screen: four concepts reviewed, five illustrative cost checks passed. Existing repair bounty, peer backup, local control and connectivity competitors. Cross-market repair funding exploratory only; no distinctive advantage. Review pending.
 
 R004 distributed compute screen: local-first creator batch workbench and cross-operator reciprocal capacity exploratory; strong Golem, SheepIt, BOINC, World Compute, app integrations and verified ML competitors. Five illustrative checks passed; no actual compute benchmark or distinctive chain advantage. Review pending.
+
+R004 UpdateGuard: real-hardware compatibility evidence and cooperative QA screen. 15/243 synthetic configurations cover all 90 pairs, not all triples; five checks passed. Existing competitors and unresolved trust/cost constraints; no distinct Syscoin advantage. Review pending.
