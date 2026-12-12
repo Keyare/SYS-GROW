@@ -6,3 +6,5 @@ R004 application screening proposed: four categories assessed against establishe
 See research/ROADMAP.md and GitHub issues. Public outreach, deployment, spending and changes to agent policy require human approval.
 
 R004 native integration: official v5.1.3 checksum-verified isolated regtest run 48930705628 passed 13/13 identity, isolation and active-chain commitment assertions; record validation passed. No live activation, registered Sentry membership, production finality or comparative advantage established. Independent review pending.
+
+R004 follow-up: native 13/13 result reconfirmed from CI run 48932218217. Walletless negative membership/snapshot fixture prepared; execution pending. No commercial or live deployment claim.

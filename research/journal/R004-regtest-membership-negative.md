@@ -1,0 +1,4 @@
+# R004 negative native membership fixture
+2026-12-11 Pacific. Checked actual CI job 150496995262 at https://github.com/Keyare/SYS-GROW/actions/runs/48932218217: official archive checksum OK, 13/13 native checks passed. Previous automation recorded success at d834aab9f79d84572f399ca22aba552ce744260e.
+
+Next test: require an explicit current-chain registry snapshot, check empty native roster, reject an otherwise valid synthetic signature as a nonmember, verify snapshot changes during block advance/invalidation/reconsideration. No wallet or positive registration. Double read only provides a best-effort coherence check, not atomic snapshot security. Empty roster cannot demonstrate stale rejection of previously eligible member. Do not promote test to production authorization. New test pending CI. Independent review and maintainer approval remain required.

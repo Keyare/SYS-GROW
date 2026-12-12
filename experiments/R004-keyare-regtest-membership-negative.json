@@ -1,0 +1,17 @@
+{
+  "id": "R004-keyare-regtest-membership-negative",
+  "status": "running",
+  "hypothesis": "Native Syscoin signature validity must remain separate from current registered Sentry membership; a walletless empty registry permits testing rejection and snapshot invalidation before positive enrollment.",
+  "baseline": "13 native identity and inclusion assertions verified twice, most recently run 48932218217.",
+  "method": "Reuse official checksum-pinned v5.1.3 and isolated network namespace. Compare protx_capabilities tip against getblockhash/getbestblockhash and protx_list valid/registered at explicit height; reject a nonmember despite valid signature; advance one block, invalidate and reconsider it; check snapshot changes. No positive real registration.",
+  "metric": "Ten additional native assertions; previous thirteen must still pass.",
+  "stopping_rule": "Stop at bounded CI completion or failure. No wallets, funds, public node enrollment, mainnet transactions or deployment.",
+  "sources": [
+    "https://github.com/Keyare/SYS-GROW/actions/runs/48932218217",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/rpcevo.cpp#L78-L150"
+  ],
+  "results": "Previous 13 assertions reconfirmed from actual CI job logs (job 150496995262). New fixture prepared; native execution pending.",
+  "limitations": "Empty roster cannot demonstrate successful registered owner binding; stale denial also follows absence of membership. Double read is not atomic and cannot exclude ABA reorg or malicious RPC responses; detailed historical records can mix current collateral metadata. No actual collateral, owner delegation, revocation, ChainLock finality, production security or economic advantage. Research fixture only.",
+  "reproduction": "Run isolated release fixture workflow for draft PR #10; inspect 23 assertions. No user input needed.",
+  "review": "Independent review pending."
+}

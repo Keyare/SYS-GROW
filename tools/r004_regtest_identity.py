@@ -54,7 +54,7 @@ def main(bindir, checks=fixture_checks):
         def call(method, *params):
             cmd = [str(bindir/'syscoin-cli'), *common, '-rpcconnect=127.0.0.1', method, *params]
             p = subprocess.run(cmd, capture_output=True, text=True, timeout=10, check=True)
-            if method in {'gettxoutproof', 'getbestblockhash'}:
+            if method in {'gettxoutproof', 'getbestblockhash', 'getblockhash'}:
                 return p.stdout.strip()
             return json.loads(p.stdout) if p.stdout.strip() else None
         log = Path(tmp)/'startup.log'
