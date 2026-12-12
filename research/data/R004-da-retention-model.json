@@ -1,0 +1,23 @@
+{
+  "assumption": "Constant 1 GiB/day, ideal raw payload only; non-equivalent windows",
+  "scenarios": [
+    {
+      "system": "Syscoin",
+      "window_days": 0.25,
+      "ideal_payload_GiB_at_1GiB_per_day": 0.25,
+      "ratio_to_syscoin": 1
+    },
+    {
+      "system": "Celestia light-node sampling window",
+      "window_days": 7,
+      "ideal_payload_GiB_at_1GiB_per_day": 7,
+      "ratio_to_syscoin": 28
+    },
+    {
+      "system": "Ethereum specified sidecar request window",
+      "window_days": 18.204444444444444,
+      "ideal_payload_GiB_at_1GiB_per_day": 18.204444444444444,
+      "ratio_to_syscoin": 72.81777777777778
+    }
+  ]
+}
