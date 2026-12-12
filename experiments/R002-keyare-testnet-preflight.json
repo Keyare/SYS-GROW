@@ -1,0 +1,20 @@
+{
+  "id": "R002-keyare-testnet-preflight",
+  "status": "completed",
+  "hypothesis": "A dependency-free preflight can validate expected testnet chain IDs and reject malformed or wrong-network responses before a developer uses a wallet.",
+  "baseline": "Official documentation provides a curl JSON-RPC batch example and requires matching replies by ID; repository has no automated preflight.",
+  "method": "Review official RPC and network status documentation, implement read-only batch checker, run seven local synthetic tests and attempt both documented testnet endpoints once.",
+  "metric": "Seven deterministic tests pass; two live attempts separately recorded, no false live success.",
+  "stopping_rule": "Stop after local tests and one read-only attempt per network; no wallets or transactions.",
+  "sources": [
+    "https://docs.syscoin.org/docs/reference/nevm",
+    "https://docs.syscoin.org/docs/intro/status",
+    "https://docs.syscoin.org/docs/reference/overview",
+    "tools/nevm_preflight.py",
+    "tests/test_nevm_preflight.py"
+  ],
+  "results": "7/7 local synthetic tests passed in 0.001 seconds. Both live attempts failed with temporary DNS resolution failure; no chain height obtained. No onboarding time or adoption effect measured.",
+  "limitations": "Synthetic response fixtures only; live RPC behavior and human onboarding improvement remain unverified. DNS failure is environmental, not evidence of network outage. Batch unsupported endpoints fail closed.",
+  "reproduction": "python -m unittest discover -s tests -v; python tools/nevm_preflight.py tanenbaum; python tools/nevm_preflight.py genesis",
+  "review": "Independent review pending."
+}
