@@ -18,3 +18,5 @@ R004 news provenance screen: Reddit complaints and established C2PA/Reuters/Star
 R004 digital purchase continuity: consumer complaints and Stop Killing Games evidence, GOG/Movie Anywhere/Ultra alternatives, NIST/RFC4998 and existing PQ chain competition. 7/7 synthetic prerequisite checks passed; no difference in offline use between equal-proof offline signed and hypothetical chain receipts. Conditional exclusive transfer remains exploratory; no Syscoin superiority established. Review pending.
 
 R004 Ethereum adoption pattern screen: seven adoption cases and one negative case, metric provenance, liquidity cold-start constraint and three exploratory cross-ecosystem utility hypotheses. No distinctive advantage or customer demand demonstrated; independent review pending.
+
+R004 targeted killer-app screen: verified digital-service delivery candidate, x402/VCAP/Cloudflare/Brevis prior art, source-pinned private PoDA reference arithmetic. Four checks passed; reported 98.86% calldata reduction is not net cost or mainnet readiness. Candidate conditional, no recommendation or independently established distinctive advantage. Review pending.

@@ -1,0 +1,36 @@
+{
+  "inline": 64726,
+  "ref": 740,
+  "delta": 63986,
+  "percentReduction": 98.85671909279115,
+  "min": 247064,
+  "max": 1032656,
+  "scenarios": [
+    {
+      "extraGas": 0,
+      "netGasSavingsMin": 247064,
+      "netGasSavingsMax": 1032656
+    },
+    {
+      "extraGas": 250000,
+      "netGasSavingsMin": -2936,
+      "netGasSavingsMax": 782656
+    },
+    {
+      "extraGas": 500000,
+      "netGasSavingsMin": -252936,
+      "netGasSavingsMax": 532656
+    },
+    {
+      "extraGas": 1000000,
+      "netGasSavingsMin": -752936,
+      "netGasSavingsMax": 32656
+    },
+    {
+      "extraGas": 1250000,
+      "netGasSavingsMin": -1002936,
+      "netGasSavingsMax": -217344
+    }
+  ],
+  "assertions": 4
+}
