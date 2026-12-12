@@ -1,0 +1,42 @@
+{
+  "assumptions": {
+    "design": 180,
+    "unit": 12,
+    "currency": "CAD",
+    "illustrative": true
+  },
+  "rows": [
+    {
+      "owners": 1,
+      "individualCost": 192,
+      "pooledCost": 192,
+      "maximumExtraCostFor20PercentSaving": -38.4
+    },
+    {
+      "owners": 3,
+      "individualCost": 192,
+      "pooledCost": 72,
+      "maximumExtraCostFor20PercentSaving": 81.6
+    },
+    {
+      "owners": 6,
+      "individualCost": 192,
+      "pooledCost": 42,
+      "maximumExtraCostFor20PercentSaving": 111.6
+    },
+    {
+      "owners": 12,
+      "individualCost": 192,
+      "pooledCost": 27,
+      "maximumExtraCostFor20PercentSaving": 126.6
+    },
+    {
+      "owners": 30,
+      "individualCost": 192,
+      "pooledCost": 18,
+      "maximumExtraCostFor20PercentSaving": 135.6
+    }
+  ],
+  "assertions": 5,
+  "limitations": "Illustrative arithmetic, not vendor quotes, customer demand, chain fee or performance measurements. No validation, shipping, taxes, failed designs or payment costs."
+}

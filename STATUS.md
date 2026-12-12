@@ -24,3 +24,5 @@ R004 targeted killer-app screen: verified digital-service delivery candidate, x4
 R004 niche complaint discovery: six concrete concepts screened, retained REAPER music provenance, portable print permissions exploratory. No comparative advantage established; no implementation. Independent review pending.
 
 R004 community voucher screen: gift card fraud, residual balances, ticket resale and paywall complaints reviewed. Existing blockchain and conventional competitors; six synthetic checks passed, no distinctive advantage. Cooperative voucher interface exploratory only. Review pending.
+
+R004 repair and infrastructure continuity screen: four concepts reviewed, five illustrative cost checks passed. Existing repair bounty, peer backup, local control and connectivity competitors. Cross-market repair funding exploratory only; no distinctive advantage. Review pending.
