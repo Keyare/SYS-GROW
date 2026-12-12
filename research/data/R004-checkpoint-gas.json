@@ -1,0 +1,38 @@
+[
+  {
+    "lookups": 1,
+    "batched_precompile_gas": 5500,
+    "separate_precompile_gas": 5500,
+    "reduction": 0
+  },
+  {
+    "lookups": 10,
+    "batched_precompile_gas": 14500,
+    "separate_precompile_gas": 55000,
+    "reduction": 0.7363636363636363
+  },
+  {
+    "lookups": 50,
+    "batched_precompile_gas": 54500,
+    "separate_precompile_gas": 275000,
+    "reduction": 0.8018181818181818
+  },
+  {
+    "lookups": 100,
+    "batched_precompile_gas": 104500,
+    "separate_precompile_gas": 550000,
+    "reduction": 0.81
+  },
+  {
+    "lookups": 101,
+    "batched_precompile_gas": 110000,
+    "separate_precompile_gas": 555500,
+    "reduction": 0.801980198019802
+  },
+  {
+    "lookups": 1000,
+    "batched_precompile_gas": 1045000,
+    "separate_precompile_gas": 5500000,
+    "reduction": 0.81
+  }
+]
