@@ -1,0 +1,30 @@
+{
+  "id": "R004-keyare-human-first-prospectus",
+  "status": "completed",
+  "hypothesis": "Current sentiment and product case evidence justify testing utility-first interfaces with transparent abstraction against conventional alternatives.",
+  "baseline": "Earlier R004 screen did not include representative current sentiment or product closure cases.",
+  "method": "Review dated polling, public forum discussions, product operator documentation and closure announcements; draft evidence-qualified opportunity prospectus and pilot gates.",
+  "metric": "Document at least four sentiment sources, two discussion examples, four product cases and four candidate opportunities with alternatives and limitations.",
+  "stopping_rule": "Desk research only; no user recruitment, funding, deployment or claims of validated demand.",
+  "sources": [
+    "https://data.verasight.io/money/crypto-has-far-more-critics-than-fans/",
+    "https://news.gallup.com/poll/714590/crypto-ownership-falls-2025-high.aspx",
+    "https://researchco.ca/2026/06/04/crypto-canada/",
+    "https://www.visa.ca/en_CA/about-visa/newsroom/press-releases/consumer-protection-could-more-than-double-stablecoin-adoptions-among-canadians.html",
+    "https://www.bis.org/publications/qr-202612/households-views-digital-innovation",
+    "https://www.pewresearch.org/short-reads/2026/06/08/about-1-in-5-americans-have-used-crypto-republicans-use-has-ticked-up/",
+    "https://www.reddit.com/r/CryptoCurrency/comments/1tq02ga/why_does_using_btc_still_require_so_many_steps/",
+    "https://www.reddit.com/r/UI_Design/comments/1stnhgb/is_crypto_wallet_ux_still_too_complicated_or_are/",
+    "https://support.stripe.com/questions/understanding-stripes-crypto-products?locale=en-GB",
+    "https://www.helium.com/blog/industrial-shifts-aren%E2%80%99t-linear-a-metrics-update",
+    "https://www.maersk.com/news/articles/2022/11/29/maersk-and-ibm-to-discontinue-tradelens/",
+    "https://www.reddit.com/r/CollectibleAvatars/comments/1n2lajo/closing_up_the_shop/",
+    "https://www.reddit.com/r/avatartrading/comments/1n3e9iq",
+    "https://datacatalog.worldbank.org/search/dataset/0037898/remittance-prices-worldwide",
+    "https://opentimestamps.org/"
+  ],
+  "results": "Six sentiment sources, public discussion examples, four product cases and four conditional candidates recorded. Receipt workflow selected for low-cost prototype feasibility, not proven demand.",
+  "limitations": "Non-systematic search, North America-heavy polling, commercial sponsor bias, selected forum anecdotes, no verified comparative cost or human usability data. Case studies do not establish causation or profitability.",
+  "reproduction": "Review cited source dates/methodologies and research/prospectus/human-first-v0.1.md; independently reproduce evidence and preregister a conventional-baseline pilot before testing.",
+  "review": "Independent review pending."
+}
