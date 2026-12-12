@@ -4,3 +4,5 @@ Phase: bootstrap. No deployments, adoption gains or price effects have been veri
 R004 application screening proposed: four categories assessed against established alternatives, synthetic batching arithmetic executed, six checks passed. No confirmed customers or incremental Syscoin advantage; a conditional document-integrity pilot is the next candidate if an unmet need is established. Independent review pending. R001, R002 and R006 have separate draft PRs with successful CI as of 2026-12-11.
 
 See research/ROADMAP.md and GitHub issues. Public outreach, deployment, spending and changes to agent policy require human approval.
+
+R004 native integration: official v5.1.3 checksum-verified isolated regtest run 48930705628 passed 13/13 identity, isolation and active-chain commitment assertions; record validation passed. No live activation, registered Sentry membership, production finality or comparative advantage established. Independent review pending.
