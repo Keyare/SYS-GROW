@@ -1,0 +1,19 @@
+{
+  "id": "R004-keyare-regtest-identity-harness",
+  "status": "in_progress",
+  "hypothesis": "Native Syscoin Core v5.1.3 verifies the previous synthetic compact signature against a witness-v0 owner address and rejects changes with no wallets or network peers.",
+  "baseline": "Offline reconstructed message-format fixture and synthetic authorization policy.",
+  "method": "Prepare wallet-disabled isolated regtest integration; pin upstream Linux archive SHA256 from release metadata; test exact local harness syntax, address encoding and mock RPC flow; run release fixture on standard public GitHub runner with a separate loopback-only network namespace.",
+  "metric": "Seven actual daemon RPC checks, separately record two address and seven mocked checks; no native success claim until actual execution.",
+  "stopping_rule": "Stop after six-minute bounded CI job or any integrity/isolation failure; do not relax wallet, network or budget constraints.",
+  "sources": [
+    "https://github.com/syscoin/syscoin/releases/tag/v5.1.3",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/kernel/chainparams.cpp#L736",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/signmessage.cpp#L17-L62",
+    "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/init.cpp"
+  ],
+  "results": "Local syntax compilation passed, two address checks and seven mocked RPC checks passed. No daemon in local runtime; curl failed DNS. Release-backed workflow prepared; actual daemon execution pending.",
+  "limitations": "Fixture addresses are public test material, not actual registered Sentry owners. No registration, collateral, chain finality, anchoring or actual signing tested. Mocked RPC success is not real compatibility. Release digest pins bytes but does not replace independent upstream release-signature verification. CI permissions/startup may fail. No economic advantage demonstrated.",
+  "reproduction": "python tools/r004_regtest_identity.py --bin-dir /path/to/reviewed/syscoin/bin (only isolated environment); workflow uses release v5.1.3 and a network namespace. Local tested harness SHA256 b5269a0334bd8c6969035175b6c7e885816fe723bfb344ddb6f75c87d8cf329d.",
+  "review": "Independent review pending."
+}
