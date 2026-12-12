@@ -1,0 +1,21 @@
+{
+  "id": "R001-keyare-baseline-snapshot",
+  "status": "completed",
+  "hypothesis": "A provenance-labelled baseline can distinguish observable infrastructure from missing adoption measures.",
+  "baseline": "No baseline dataset in main at start.",
+  "method": "Read official status and RPC docs, query GitHub release and commit metadata, and transcribe a block-height-anchored third-party cached explorer snapshot. Label missing metrics explicitly.",
+  "metric": "Each observation has scope, source, unit and evidence class; missing measurements remain blank.",
+  "stopping_rule": "Stop after the bounded source audit; do not claim live measurements without direct responses.",
+  "sources": [
+    "https://docs.syscoin.org/docs/intro/status",
+    "https://docs.syscoin.org/docs/reference/nevm",
+    "https://docs.syscoin.org/docs/dev-resources/documentation/javascript-sdk-ref/blockbook",
+    "https://explorer.nodehub.io/syscoin",
+    "https://github.com/syscoin/syscoin/releases/tag/v5.1.3",
+    "https://github.com/syscoin/syscoin/commit/de30f6155497c33010697a61bc6f8797789a5491"
+  ],
+  "results": "15 rows: 12 observed/documented values and 3 explicitly missing. A cached explorer reported 10 consecutive single-transaction UTXO blocks; this does not measure NEVM, Rollux or genuine users.",
+  "limitations": "Explorer snapshot crawl reported roughly two weeks old, exact observation date unknown; no direct RPC measurements or active developer count; sample nonrandom; primary release metadata is not a measure of adoption.",
+  "reproduction": "Run python tools/baseline_check.py; query official Blockbook and NEVM read-only endpoints independently to obtain a fresh, separately dated baseline; verify block anchors before comparing.",
+  "review": "Independent review pending; no deployment or price effect measured."
+}
