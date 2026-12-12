@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-12",
+  "columns": [
+    "project",
+    "job",
+    "observation",
+    "limitations",
+    "pattern"
+  ],
+  "cases": [
+    [
+      "Uniswap",
+      "Exchange",
+      "$3T+ cumulative trading volume",
+      "Provider cumulative; multi-chain",
+      "Liquidity, standardized reusable exchange interface"
+    ],
+    [
+      "Aave",
+      "Lending",
+      "$11.647B Ethereum TVL",
+      "DefiLlama Dec 12; capital stock not customers",
+      "Shared liquidity and composable lending"
+    ],
+    [
+      "Lido",
+      "Staking",
+      "$14.127B Ethereum TVL",
+      "DefiLlama Dec 12; capital stock not revenue",
+      "Makes existing protocol reward accessible"
+    ],
+    [
+      "Safe",
+      "Programmable accounts",
+      "$60B+ secured assets",
+      "Provider Feb 23 2026; multi-chain",
+      "Repeated team security needs, standard accounts and integrations"
+    ],
+    [
+      "The Graph",
+      "Developer indexing",
+      "1.27T+ historical queries",
+      "Provider Q3 review; multi-chain; no unique paying count",
+      "Common reusable API, existing applications as customers"
+    ],
+    [
+      "ENS",
+      "Naming",
+      "600+ resolution integrations",
+      "Provider Nov 2026; integration not user count",
+      "Interoperable naming, renewals, distribution via existing apps"
+    ],
+    [
+      "Stripe/Shopify",
+      "Stablecoin settlement",
+      "34 countries announced",
+      "June 2025 announcement; not realized active merchants",
+      "Existing merchant distribution and local currency payout"
+    ],
+    [
+      "Blur",
+      "NFT marketplace (negative)",
+      "Reported >99.5% volume decline; closure",
+      "CoinDesk Oct 13 2026; secondary reporting",
+      "Incentivized volume and zero protocol revenue did not guarantee continuity"
+    ]
+  ]
+}

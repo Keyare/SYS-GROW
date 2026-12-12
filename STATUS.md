@@ -16,3 +16,5 @@ R004 consumer-complaint screen: anti-impersonation directory explored after Redd
 R004 news provenance screen: Reddit complaints and established C2PA/Reuters/Starling/NewsDiffs/GDELT alternatives reviewed. Seven synthetic correction-delivery checks passed; six-hour temporary retention alone recovered 4/12 notices across offline scenarios. No distinctive Syscoin advantage, real users or live readiness demonstrated. Independent review pending.
 
 R004 digital purchase continuity: consumer complaints and Stop Killing Games evidence, GOG/Movie Anywhere/Ultra alternatives, NIST/RFC4998 and existing PQ chain competition. 7/7 synthetic prerequisite checks passed; no difference in offline use between equal-proof offline signed and hypothetical chain receipts. Conditional exclusive transfer remains exploratory; no Syscoin superiority established. Review pending.
+
+R004 Ethereum adoption pattern screen: seven adoption cases and one negative case, metric provenance, liquidity cold-start constraint and three exploratory cross-ecosystem utility hypotheses. No distinctive advantage or customer demand demonstrated; independent review pending.
