@@ -1,0 +1,3 @@
+# Native commitment integration: first attempt
+
+2026-12-11 Pacific. Official release checksum passed. Workflow https://github.com/Keyare/SYS-GROW/actions/runs/48930577125 failed in Python wrapper at getbestblockhash after invalidateblock. Raw CLI hash text is not JSON. Explicit string decoding added for getbestblockhash, retaining strict JSON decoding for structured RPC responses and all existing assertions. The entire native test must rerun before claiming successful blockchain inclusion or stale-proof rejection. Repository validator passed https://github.com/Keyare/SYS-GROW/actions/runs/48930577138. No real funds or public-network activity. No input required for this correction.

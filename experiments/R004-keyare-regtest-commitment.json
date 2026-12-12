@@ -9,9 +9,11 @@
   "sources": [
     "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/mining.cpp#L211-L244",
     "https://github.com/syscoin/syscoin/blob/de30f6155497c33010697a61bc6f8797789a5491/src/rpc/txoutproof.cpp#L123-L165",
-    "https://github.com/Keyare/SYS-GROW/actions/runs/48930362631"
+    "https://github.com/Keyare/SYS-GROW/actions/runs/48930362631",
+    "https://github.com/Keyare/SYS-GROW/actions/runs/48930577125",
+    "https://github.com/Keyare/SYS-GROW/actions/runs/48930577138"
   ],
-  "results": "Source-grounded harness prepared; new test execution not yet observed.",
+  "results": "First release-backed run 48930577125 failed after invalidateblock at getbestblockhash: CLI emits a raw string, harness attempted json.loads and raised JSONDecodeError. Checksum verified and execution reached stale-block test; overall assertions not yet established. Corrected explicit raw-text handling for both hash and proof RPCs. Rerun pending. Repository validation run 48930577138 passed.",
   "limitations": "Uses a synthetic regtest coinbase script, not an ordinary production transaction or fee measurement. No actual ChainLock finality, AuxPoW security comparison, external archival retrieval or live node enrollment. No production recommendation.",
   "reproduction": "Run PR's isolated Syscoin release identity fixture workflow; inspect full job results. Wallet-disabled regtest only.",
   "review": "Independent review pending."
