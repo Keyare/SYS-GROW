@@ -20,3 +20,5 @@ R004 digital purchase continuity: consumer complaints and Stop Killing Games evi
 R004 Ethereum adoption pattern screen: seven adoption cases and one negative case, metric provenance, liquidity cold-start constraint and three exploratory cross-ecosystem utility hypotheses. No distinctive advantage or customer demand demonstrated; independent review pending.
 
 R004 targeted killer-app screen: verified digital-service delivery candidate, x402/VCAP/Cloudflare/Brevis prior art, source-pinned private PoDA reference arithmetic. Four checks passed; reported 98.86% calldata reduction is not net cost or mainnet readiness. Candidate conditional, no recommendation or independently established distinctive advantage. Review pending.
+
+R004 niche complaint discovery: six concrete concepts screened, retained REAPER music provenance, portable print permissions exploratory. No comparative advantage established; no implementation. Independent review pending.
