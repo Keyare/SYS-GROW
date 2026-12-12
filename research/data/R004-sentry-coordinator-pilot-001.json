@@ -1,0 +1,135 @@
+{
+  "runs": [
+    {
+      "mode": "central",
+      "completed_by_tick24": 15,
+      "eventual_completed": 24,
+      "reassigned_expired_claims": 1,
+      "conflicting_claims": 0,
+      "review_assignments": 24
+    },
+    {
+      "mode": "federated_ideal",
+      "completed_by_tick24": 23,
+      "eventual_completed": 24,
+      "reassigned_expired_claims": 1,
+      "conflicting_claims": 0,
+      "review_assignments": 24
+    },
+    {
+      "mode": "sentry_overlay_ideal",
+      "completed_by_tick24": 23,
+      "eventual_completed": 24,
+      "reassigned_expired_claims": 1,
+      "conflicting_claims": 0,
+      "review_assignments": 24
+    }
+  ],
+  "quorums": [
+    {
+      "n": 3,
+      "q": 2,
+      "f": 1,
+      "min_intersection": 1,
+      "safe_intersection": false,
+      "available_after_f_crashes": true,
+      "witness": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "n": 4,
+      "q": 3,
+      "f": 1,
+      "min_intersection": 2,
+      "safe_intersection": true,
+      "available_after_f_crashes": true,
+      "witness": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 7,
+      "q": 5,
+      "f": 2,
+      "min_intersection": 3,
+      "safe_intersection": true,
+      "available_after_f_crashes": true,
+      "witness": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          0,
+          1,
+          2,
+          5,
+          6
+        ]
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "name": "central loses eight available scheduling slots",
+      "pass": true
+    },
+    {
+      "name": "ideal federation completes 23 of 24 by deadline",
+      "pass": true
+    },
+    {
+      "name": "ideal Sentry overlay equals federation",
+      "pass": true
+    },
+    {
+      "name": "all tasks eventually complete",
+      "pass": true
+    },
+    {
+      "name": "no duplicate accepted claims in serialized model",
+      "pass": true
+    },
+    {
+      "name": "expired claim recovered",
+      "pass": true
+    },
+    {
+      "name": "distinct worker review assigned",
+      "pass": true
+    },
+    {
+      "name": "3-node majority unsafe under one equivocation",
+      "pass": true
+    },
+    {
+      "name": "4-node 3-quorum meets intersection for f=1",
+      "pass": true
+    },
+    {
+      "name": "7-node 5-quorum meets intersection for f=2",
+      "pass": true
+    }
+  ],
+  "limitations": "Single-process abstract serialized queue; ideal availability oracle; no real distributed protocol, cryptographic identity, actual independent review, resource or network measurements. Quorum intersection is necessary, not sufficient for Byzantine consensus."
+}
