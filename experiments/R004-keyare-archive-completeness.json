@@ -1,0 +1,17 @@
+{
+  "id": "R004-keyare-archive-completeness",
+  "status": "completed",
+  "hypothesis": "Independent complete-batch reconstruction detects missing and duplicate indexes and reduces redundant proof storage.",
+  "baseline": "Existing 1000-record fixture with per-record proofs.",
+  "method": "Reimplement count-bound tree from documented fixture independently in Python, compare expected root, test complete archive validation, calculate serialized JSON size and raw shared-tree byte count.",
+  "metric": "Ten fixed assertions; exact byte counts.",
+  "stopping_rule": "Stop after local synthetic validation; no blockchain transactions or live archive.",
+  "sources": [
+    "https://github.com/Keyare/SYS-GROW/blob/bb165f777caa5eec14f88c3f9f96072a22059b5a/tools/r004_research_archive.py",
+    "https://github.com/Keyare/SYS-GROW/blob/bb165f777caa5eec14f88c3f9f96072a22059b5a/research/data/R004-research-archive-fixture.json"
+  ],
+  "results": "10/10 checks passed in actual local Python execution. Reproduced original root exactly. Per-record proof JSON 813781 bytes; indexed records JSON 133781 bytes (83.56% smaller); raw full tree 65504 bytes, combined 199285 bytes before metadata. Missing, duplicate, altered and out-of-range entries rejected.",
+  "limitations": "Whole batch needed for reconstruction without retained proofs; independent record access needs proof or tree. Synthetic fixture, no real chain anchoring, network, signed events, operational storage costs, actual archival durability or comparative Syscoin advantage. Trusted commitment and count assumed. No external independent reviewer yet.",
+  "reproduction": "python tools/r004_archive_completeness.py; locally executed source SHA256 687ad0b214cc2f13709b17664b762e2efb52786c57af4411531ff437f2ba4a38.",
+  "review": "Independent reviewer pending."
+}

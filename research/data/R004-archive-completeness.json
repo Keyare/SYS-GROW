@@ -1,0 +1,24 @@
+{
+  "events": 1000,
+  "root": "f705e0aa52d96ab6f9ec1f7e594490261cad25d6099b180768b102dce3de4f00",
+  "checks": {
+    "independent root matches prior fixture": true,
+    "complete archive accepted": true,
+    "reordered transport accepted": true,
+    "missing record rejected": true,
+    "duplicate replacing missing index rejected": true,
+    "extra entry rejected": true,
+    "altered record rejected": true,
+    "boolean index rejected": true,
+    "out-of-range index rejected": true,
+    "incorrect trusted root rejected": true
+  },
+  "passed": 10,
+  "sizes": {
+    "per_record_proofs_json": 813781,
+    "indexed_records_json": 133781,
+    "shared_tree_raw_bytes": 65504,
+    "indexed_records_plus_raw_tree_bytes": 199285
+  },
+  "reduction_without_per_record_proofs": 0.8356056482026492
+}
