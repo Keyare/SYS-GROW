@@ -1,0 +1,58 @@
+[
+  {
+    "ttl": 5,
+    "outage": 0,
+    "acceptedAfterRevocation": 4,
+    "deniedStale": 0,
+    "deniedRevoked": 596
+  },
+  {
+    "ttl": 5,
+    "outage": 120,
+    "acceptedAfterRevocation": 4,
+    "deniedStale": 115,
+    "deniedRevoked": 481
+  },
+  {
+    "ttl": 30,
+    "outage": 0,
+    "acceptedAfterRevocation": 29,
+    "deniedStale": 0,
+    "deniedRevoked": 571
+  },
+  {
+    "ttl": 30,
+    "outage": 120,
+    "acceptedAfterRevocation": 29,
+    "deniedStale": 90,
+    "deniedRevoked": 481
+  },
+  {
+    "ttl": 60,
+    "outage": 0,
+    "acceptedAfterRevocation": 59,
+    "deniedStale": 0,
+    "deniedRevoked": 541
+  },
+  {
+    "ttl": 60,
+    "outage": 120,
+    "acceptedAfterRevocation": 59,
+    "deniedStale": 60,
+    "deniedRevoked": 481
+  },
+  {
+    "ttl": 300,
+    "outage": 0,
+    "acceptedAfterRevocation": 299,
+    "deniedStale": 0,
+    "deniedRevoked": 301
+  },
+  {
+    "ttl": 300,
+    "outage": 120,
+    "acceptedAfterRevocation": 299,
+    "deniedStale": 0,
+    "deniedRevoked": 301
+  }
+]
